@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
-        with: { repository: sahiljangra12/proof-gravity, ref: v1.0.0, path: .proofgravity }
+        with: { repository: sahiljangra12/proof-gravity, ref: v1.0.1, path: .proofgravity }
       - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - run: node .proofgravity/cli/proofgravity.mjs compare-results results/expected.csv results/observed.csv

@@ -1,6 +1,6 @@
 # Implementation status
 
-Version 1.0.0, 29 December 2026. "Tested" means that an automated test covers it. Limits are in KNOWN_LIMITATIONS.md.
+Version 1.0.1, 29 December 2026. "Tested" means that an automated test covers it. Limits are in KNOWN_LIMITATIONS.md.
 
 | # | Deliverable | Status | Files | Test |
 | --- | --- | --- | --- | --- |

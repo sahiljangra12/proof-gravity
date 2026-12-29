@@ -1,4 +1,4 @@
-export const ENGINE_VERSION = '1.0.0';
+export const ENGINE_VERSION = '1.0.1';
 export type Status = 'consistent' | 'consistent-rounding' | 'potential' | 'discrepancy' | 'extraction' | 'unsupported' | 'insufficient' | 'review';
 export const STATUS: Record<Status, { label: string; meaning: string }> = {
   consistent: { label: 'Consistent', meaning: 'The reported numbers agree with each other as printed.' },
