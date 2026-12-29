@@ -1,0 +1,46 @@
+{
+  "schema": "proofgravity-verification/1.0",
+  "projectId": "example-project",
+  "researchId": "EX-0001",
+  "division": "Example division",
+  "artifactVersion": "1.0.0",
+  "sources": [
+    {
+      "title": "Invented source for demonstration"
+    }
+  ],
+  "datasets": [
+    {
+      "name": "example.csv",
+      "version": "2026-12-29"
+    }
+  ],
+  "methodology": "Reran the script and compared each printed number at half a unit in the last digit.",
+  "checks": [
+    {
+      "id": "coefficient",
+      "expected": "0.52",
+      "observed": "0.5237",
+      "result": "within rounding"
+    },
+    {
+      "id": "observations",
+      "expected": "1204",
+      "observed": "1204",
+      "result": "match"
+    },
+    {
+      "id": "mean",
+      "expected": 7.4,
+      "observed": 7.43,
+      "tolerance": 0.01,
+      "result": "within tolerance"
+    }
+  ],
+  "reviewStatus": "not reviewed",
+  "limitations": [
+    "Demonstration only."
+  ],
+  "timestamp": "2026-12-29T12:00:00Z",
+  "softwareVersion": "1.0.0"
+}

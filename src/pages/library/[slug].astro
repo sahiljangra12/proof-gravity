@@ -1,0 +1,12 @@
+---
+import Page from '../../layouts/Page.astro';
+import Tex from '../../components/Tex.astro';
+import Refs from '../../components/Refs.astro';
+import { LIBRARY } from '../../data/library';
+import type { Article } from '../../data/library';
+export const getStaticPaths = () => LIBRARY.map((a, i) => ({ params: { slug: a.slug }, props: { a, next: LIBRARY[(i + 1) % LIBRARY.length] } }));
+const { a, next } = Astro.props as { a: Article; next: Article }, b = import.meta.env.BASE_URL.replace(/\/?$/, '/'), val = a.calc!.value.toFixed(a.calc!.digits);
+---
+<Page title={a.title} lead={a.summary} description={`${a.summary} ${a.definition}`}><article class="art-body"><div class="main"><p class="def">{a.definition}</p><h2>When to use it</h2><p>{a.use}</p><h2>Assumptions</h2><ul>{a.assumptions.map(x => <li>{x}</li>)}</ul><h2>Formula</h2>{a.math.map(f => <Tex f={f} />)}<h2>Worked example</h2><p>{a.example}</p><h2>How to read it</h2><p>{a.reading}</p><h2>Common errors</h2><ul>{a.errors.map(x => <li>{x}</li>)}</ul><h2>When intuition fails</h2><p>{a.counter}</p><h2>How to check it</h2><p>{a.check}</p><h2>References</h2><Refs keys={a.refs} /></div>
+<aside><p class="dim" style="margin:0">{a.calc!.label}</p><p class="big">{val}</p><p>{a.calc!.expr}</p><p class="dim small">This value is recomputed by the test suite before each release.</p>{a.tool && <p style="margin-top:28px"><a class="btn sm" href={b + a.tool[1]}>{a.tool[0]}</a></p>}<p style="margin-top:28px"><a href={`${b}library/${next.slug}/`}>Next: {next.title}</a></p></aside></article></Page>
+<style is:global>.art-body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,7vw,120px);align-items:start}.art-body .main h2{font-size:22px;margin:42px 0 12px}.art-body .def{font-size:22px;line-height:1.45}.art-body aside{position:sticky;top:110px;border-top:2px solid var(--ink);padding-top:22px}.art-body .big{margin:4px 0 12px}@media(max-width:900px){.art-body{grid-template-columns:minmax(0,1fr)}.art-body aside{position:static}}</style>

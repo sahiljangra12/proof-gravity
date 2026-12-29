@@ -1,0 +1,9 @@
+---
+import Page from '../layouts/Page.astro';
+---
+<Page title="Methodology" heading="Assess a study design" lead="Questions for twelve kinds of study. The answers are your judgement, and the summary counts them without turning them into a score."><div class="side rev"><div id="sum" class="stick"></div><div id="cl"></div></div></Page>
+<style is:global>.side.rev{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}.stick{position:sticky;top:100px}@media(max-width:900px){.side.rev{grid-template-columns:minmax(0,1fr)}.side.rev .stick{position:static;order:2}}</style>
+<script>
+import { DESIGNS, questionsFor } from '../data/methodology'; import { checklistFindings, countAnswers, mountDesign } from '../app/checklist'; import { toCsv } from '../engine/table'; import { $, button, download, h, kv, put } from '../app/dom';
+mountDesign($('#cl'), DESIGNS, questionsFor, (id, qs, st) => { const d = DESIGNS.find(x => x.id === id)!, f = checklistFindings(qs, st), c = countAnswers(qs, st), left = qs.length - c.reduce((a, x) => a + x[1], 0); put($('#sum'), h('h2', { style: 'font-size:24px;margin-bottom:10px' }, d.name), h('p', null, d.about), h('p', null, 'Guideline: ', h('a', { href: d.guideline[1], rel: 'noopener', target: '_blank' }, d.guideline[0])), kv([...c.map(([a, n]) => [a, String(n)] as [string, string]), ['Not answered', String(left)]]), f.length ? [h('h3', { style: 'margin:26px 0 10px' }, 'To clarify'), h('ul', null, f.map(x => h('li', null, x.title.replace(/^[^:]+: /, ''))))] : null, h('div', { class: 'row', style: 'margin-top:22px' }, button('Download answers', () => download(`methodology-${id}.csv`, toCsv([['area', 'question', 'answer', 'note'], ...qs.map(q => [q.area, q.q, st[q.id]?.a ?? 'Not answered', st[q.id]?.note])]), 'text/csv')))); });
+</script>

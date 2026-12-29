@@ -1,0 +1,9 @@
+---
+import Page from '../layouts/Page.astro';
+---
+<Page title="Dataset audit" lead="Open a table to find duplicates, gaps, impossible values, mixed spellings and columns that may identify people. Nothing is changed or uploaded."><div id="in"></div><div id="msg" role="status"></div><div id="out" style="margin-top:36px"></div></Page>
+<script>
+import { SAMPLE_CSV } from '../data/cases'; import { DATA_ACCEPT, FileError, loadFile } from '../app/files'; import { showData } from '../app/dataview'; import { $, drop, field, h, put, select } from '../app/dom'; import type { Table } from '../engine/table'; import { parseCsv } from '../engine/table';
+const out = $('#out'), msg = $('#msg'); const open = (t: Table[]) => { const host = h('div'), p = select(t.map((x, i) => [String(i), x.name]), '0', () => void showData(host, t[+p.value])); put(out, t.length > 1 ? h('div', { class: 'fields', style: 'margin-bottom:22px' }, field('Sheet', p)) : null, host); return showData(host, t[0]); };
+put($('#in'), drop('Drop a CSV, TSV, Excel, JSON or Parquet file here.', DATA_ACCEPT, async f => { put(msg, h('p', { class: 'dim', style: 'margin-top:16px' }, 'Reading…')); try { const isTxt = /\.txt$/i.test(f[0].name), l = isTxt ? null : await loadFile(f[0]), t = isTxt ? [parseCsv(await f[0].text(), f[0].name)] : l!.tables; if (!t?.length) throw new FileError(`${f[0].name} is not a table.`); put(msg); await open(t); } catch (e) { put(msg, h('p', { class: 'err' }, e instanceof FileError ? e.message : 'This file could not be read.')); } }, 'Choose a file', false), h('p', { style: 'margin:16px 0 0' }, h('button', { class: 'link', type: 'button', onclick: () => { put(msg); void open([parseCsv(SAMPLE_CSV, 'sample-data.csv')]); } }, 'Open the sample dataset'), h('span', { class: 'dim' }, ' (invented, with planted problems)')));
+</script>

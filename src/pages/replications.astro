@@ -1,0 +1,13 @@
+---
+import Page from '../layouts/Page.astro';
+import { CASES } from '../data/cases';
+const b = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<Page title="Case studies" lead="Ten invented examples with a planted problem and a corrected version. Switch between them, edit the text and watch the same engine that reads your files."><div class="note" style="margin:0 0 20px"><p>These are demonstrations. No real study or researcher is involved.</p></div>
+{CASES.map(c => <section class="case" id={c.id} data-case={c.id}><div class="side"><div><h2>{c.title}</h2><p>{c.story}</p><p class="dim">{c.lesson}</p><h4>Expected finding</h4><p>{c.expected}</p><h4>Method</h4><p>{c.method}</p><h4>Reference calculation</h4><p>{c.reference}</p><p><a href={b + c.tool[1]}>Open {c.tool[0]}</a></p></div><div><div class="tabs" role="group" aria-label="Version"><button type="button" aria-pressed="true" data-v="before">With the problem</button><button type="button" aria-pressed="false" data-v="after">Corrected</button></div><label class="sr" for={`x-${c.id}`}>Example text</label><textarea id={`x-${c.id}`} rows={Math.min(14, Math.max(4, c.before.split('\n').length + 2))} spellcheck="false">{c.before}</textarea><div class="res" aria-live="polite" style="margin-top:20px"></div></div></div></section>)}</Page>
+<style is:global>.case{border-top:1px solid var(--line);padding:64px 0}.case h2{margin-bottom:18px;font-size:clamp(24px,2.4vw,34px)}.case h4{margin:20px 0 4px}.case p{margin-bottom:.7em}.case .tabs{margin-bottom:18px}.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}</style>
+<script>
+import { CASES } from '../data/cases'; import { runCase } from '../data/run-case'; import { $, findingList, put } from '../app/dom';
+document.querySelectorAll<HTMLElement>('[data-case]').forEach(el => { const c = CASES.find(x => x.id === el.dataset.case)!, t = $<HTMLTextAreaElement>('textarea', el), out = $('.res', el), run = () => { try { put(out, findingList(runCase({ ...c, before: t.value }, 'before'), { empty: 'No problem was found.' })); } catch { put(out, 'This text no longer has the form the example needs.'); } }; el.querySelectorAll<HTMLButtonElement>('[data-v]').forEach(b => b.addEventListener('click', () => { el.querySelectorAll('[data-v]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); t.value = c[b.dataset.v as 'before' | 'after']; run(); })); let k = 0; t.addEventListener('input', () => { clearTimeout(k); k = window.setTimeout(run, 250); }); run(); });
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>

@@ -1,0 +1,5 @@
+// Renders the PNG brand files from the SVG mark and the real hero. Run while `npm run serve` is active.
+import { chromium } from '@playwright/test'; import { readFileSync } from 'node:fs';
+const b = await chromium.launch({ executablePath: process.env.PW_EXE || undefined, args: ['--no-sandbox'] }), fav = readFileSync('public/favicon.svg', 'utf8');
+for (const s of [180, 512]) { const p = await b.newPage({ viewport: { width: s, height: s } }); await p.setContent(`<style>body{margin:0}svg{width:${s}px;height:${s}px;display:block}</style>${fav}`); await p.screenshot({ path: `public/branding/icon-${s}.png` }); await p.close(); }
+const p = await b.newPage({ viewport: { width: 1200, height: 630 } }); await p.goto(process.env.URL || 'http://localhost:4322/proof-gravity/'); await p.addStyleTag({ content: '.top nav,.burger,.ctl,.hero .row,.hero .alt{display:none!important}.hero.panel{min-height:630px!important;height:630px;padding-bottom:64px!important}.hero h1{font-size:76px!important}.top{height:96px}.hero .copy>p{margin-bottom:0!important}' }); await p.waitForTimeout(700); await p.screenshot({ path: 'public/branding/social-preview.png' }); await b.close();

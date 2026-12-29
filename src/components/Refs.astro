@@ -1,0 +1,7 @@
+---
+import data from '../data/refs.json';
+const { keys } = Astro.props as { keys: string[] };
+const R = data.items as Record<string, any>;
+const names = (a: string[]) => a.length > 3 ? `${a[0]} and others` : a.join(', ').replace(/, ([^,]*)$/, ' and $1');
+---
+<ul class="refs">{keys.map(k => { const r = R[k]; return <li>{names(r.authors)} ({r.year}). <a href={r.url} rel="noopener">{r.title.replace(/\.$/, '')}</a>{r.journal ? <>. {r.journal}</> : null}.</li>; })}</ul>

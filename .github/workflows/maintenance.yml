@@ -1,0 +1,78 @@
+name: Maintenance
+# Times are UTC. 09:37 UTC is 04:37 in New York in winter and 05:37 in summer.
+on:
+  schedule:
+    - cron: "37 9 * * *"
+    - cron: "23 10 * * 0"
+  workflow_dispatch:
+    inputs:
+      task: { description: What to run, type: choice, options: [daily, weekly], default: daily }
+permissions:
+  contents: read
+concurrency: { group: maintenance, cancel-in-progress: false }
+defaults:
+  run: { shell: bash }
+jobs:
+  daily:
+    if: vars.AUTOMATION_PAUSED != 'true' && (github.event.schedule == '37 9 * * *' || inputs.task == 'daily')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { contents: write, actions: write, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}", SITE: "https://sahiljangra12.github.io/proof-gravity/" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - run: scripts/guard.sh
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: 22 }
+      - name: Live pages answer
+        run: |
+          curl -fsS --retry 3 "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | cut -c6- > urls.txt
+          test "$(wc -l < urls.txt)" -ge 40
+          while read -r u; do curl -fsS --retry 3 -o /dev/null "$u" || { echo "broken: $u"; exit 1; }; done < urls.txt
+          rm urls.txt
+      - name: Refresh public notices on cited works
+        run: |
+          cp src/data/refs.json /tmp/old.json
+          node scripts/refresh-refs.mjs
+          if node -e 'const f=p=>JSON.stringify(JSON.parse(require("fs").readFileSync(p)).items);process.exit(f("/tmp/old.json")===f("src/data/refs.json")?0:1)'; then git checkout src/data/refs.json; echo "No change in the records." >> "$GITHUB_STEP_SUMMARY"; else
+            git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -qam "Update public metadata of cited works" && git push && gh workflow run deploy.yml && echo "Records changed. A tested release was started." >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Keep the schedule switched on
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/maintenance.yml/enable" || true
+      - name: Report a problem once
+        if: failure()
+        run: |
+          gh label create maintenance --color D93F0B 2>/dev/null || true
+          [ "$(gh issue list --label maintenance --state open --json number --jq length)" != "0" ] || gh issue create --title "Daily maintenance failed" --label maintenance --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+  weekly:
+    if: vars.AUTOMATION_PAUSED != 'true' && (github.event.schedule == '23 10 * * 0' || inputs.task == 'weekly')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions: { contents: read, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: validation/python/requirements.txt }
+      - run: npm ci --no-audit --no-fund && pip install -q -r validation/python/requirements.txt
+      - name: Independent reference calculations
+        run: python validation/python/make_reference.py --check | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: npm test
+      - name: Browser tests on the live site
+        run: npx playwright install --with-deps chromium && LIVE_URL=https://sahiljangra12.github.io/proof-gravity/ npx playwright test --project=desktop --project=phone
+      - name: Known weaknesses in dependencies
+        run: npm audit --omit=dev --audit-level=high | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Reading list
+        run: |
+          since=$(date -u -d '8 days ago' +%F)
+          curl -fsS --retry 3 "https://api.crossref.org/works?query.bibliographic=statistical+reporting+errors+reproducibility+research+methods&filter=from-created-date:$since,type:journal-article&rows=20&select=DOI,title,container-title,created" -o reading-list.json || echo '{}' > reading-list.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with: { name: reading-list, path: reading-list.json, retention-days: 30 }
+      - name: Report a problem once
+        if: failure()
+        run: |
+          gh label create maintenance --color D93F0B 2>/dev/null || true
+          [ "$(gh issue list --label maintenance --state open --json number --jq length)" != "0" ] || gh issue create --title "Weekly verification failed" --label maintenance --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

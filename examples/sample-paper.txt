@@ -1,0 +1,24 @@
+Evening light and sleep in office workers
+Demonstration paper written for ProofGravity. All data and results are invented.
+
+Abstract
+We surveyed 240 office workers (N = 240) about evening light and sleep. Brighter evenings were related to shorter sleep, b = -0.42, SE = 0.15, t(236) = -2.80, p = .006. Workers in the bright group slept 38 minutes less. Evening light causes poor sleep in all adults.
+
+1. Introduction
+Many studies have shown that light affects sleep. Whether evening light at home matters for office workers is less clear. We expected shorter sleep in brighter homes.
+
+2. Methods
+Participants completed a questionnaire and wore a light sensor for one week. Of the 240 participants, 96 of 240 (40%) worked from home. We excluded 11 people with night shifts. Data were analysed with linear regression in R version 4.4. Two-sided tests were used throughout.
+
+3. Results
+Sleep was shorter in the bright group than in the dim group, t(238) = 2.63, p = .009. The groups did not differ in age, t(238) = 0.41, p = .68, or in the share of women, χ²(1, N = 240) = 0.52, p = .47. Light and sleep length were correlated, r(238) = -.18, p = .005. Room type mattered, F(2, 237) = 3.10, p = .012. The adjusted difference was 26 minutes (95% CI: 7 to 45). In the bright group, 57 of 118 (52.1%) reported tiredness. Odds of tiredness were higher in bright homes, OR = 1.62 (95% CI 1.70 to 2.71). In a model with caffeine, b = 0.52, SE = 0.21, t = 3.90, p < .001.
+
+4. Discussion
+Evening light was associated with shorter sleep. Dimming the lights improves sleep and reduces tiredness. A limitation is that sleep was self-reported.
+
+Funding
+No external funding was received.
+
+References
+Example, A. (2021). Harbour noise and seabird nesting. Journal of Invented Studies, 6(1), 33-41.
+Wasserstein, R. L., & Lazar, N. A. (2016). The ASA statement on p-values: Context, process, and purpose. The American Statistician, 70(2), 129-133. https://doi.org/10.1080/00031305.2016.1154108

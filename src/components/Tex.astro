@@ -1,0 +1,7 @@
+---
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
+const { f, inline = false } = Astro.props;
+const html = katex.renderToString(f, { displayMode: !inline, throwOnError: true, output: 'htmlAndMathml', trust: false });
+---
+{inline ? <span set:html={html} /> : <div class="tex" tabindex="0" role="group" aria-label="Formula" set:html={html} />}

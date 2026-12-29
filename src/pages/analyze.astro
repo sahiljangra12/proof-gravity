@@ -1,0 +1,6 @@
+---
+import Page from '../layouts/Page.astro';
+---
+<Page title="Workspace" heading="Research workspace" lead="Bring a paper together with its data, code and references. Every check runs on your device and points back to the passage it came from." description="Review a research paper with its data, code and references in one private workspace that runs in your browser."><div id="app"><p class="dim">Loading the workspace. JavaScript is needed, because all checks run in your browser.</p></div></Page>
+<style is:global>.page:has(#app .ws){max-width:2200px}.page:has(#app .ws)>header{margin-bottom:34px}</style>
+<script>import { initWorkspace } from '../app/workspace'; import { $ } from '../app/dom'; initWorkspace($('#app'));</script>

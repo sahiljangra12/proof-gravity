@@ -1,0 +1,4002 @@
+[
+{
+"text": "The groups differed, F(1, 232) = 0.01, p = 0.920.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found χ²(1, N = 853) = 0.97; p = .51.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(1, 62) = 0.14, p = .71.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(103) = 0.43, p < 0.05, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(275) = -0.14, p = 0.889, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(1, 21) = 0.82; p = .04.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(176) = −1.43, p = 0.15, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found r(363) = .03; p = 0.17.",
+"kind": "r",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; z = -2.04, p = 0.04, which we return to below.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, F(5, 250) = 1.11, p = .90.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(3, 288) = 3.592, p = 0.014, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(385) = 1.91, η2 = .04, p = .038.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(94) = 1.01, p = .32.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(103) = -1.46, p = 0.07).",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(43) = 0.33; p = .743.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(1, 187) = 2.70, 95% CI [0.10, 0.52], p = .61.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(3, N = 557) = 11.97, η2 = .04, p = .007.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(288) = 0.91, p < .001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(271) = -0.13, p = .90, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ2(1) = 3.09, p = 0.01.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(326) = -5.52, p < 0.01).",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ²(5, N = 525) = 4.55, p = .76.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(3, 249) = 2.734, p = .04).",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(128) = 0.606, p = .99).",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ²(7, N = 294) = 9.92, p = .193, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 224) = 0.02, p = .990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(4, 254) = 0.84, η2 = .04, p = 0.50.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(378) = 1.37, p = 0.28, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 183) = 2.82, p = .040.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ2(4) = 2.51, p = .990).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found z = -1.76; p = 0.08.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, F(4, 124) = 2.09, p = 0.009.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(5, 259) = 1.07, p = .377.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ2(4) = 10.97, p = .01).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found t(142) = -0.728; p = 0.468.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(3, 284) = 2.47, 95% CI [0.10, 0.52], p = 0.15.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; z = 0.85, p = .395, which we return to below.",
+"kind": "z",
+"error": false
+},
+{
+"text": "There was an effect of condition (r(335) = -.01, p = .99).",
+"kind": "r",
+"error": true
+},
+{
+"text": "We found F(5, 272) = 1.57; p = .169.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(350) = 0.813, p = .115).",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ²(7, N = 398) = 6.88, p = 0.441, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(5, 161) = 0.84, p < 0.001.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, z = 2.08, p = 0.038.",
+"kind": "z",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ²(2, N = 122) = 0.59, p = .064).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, z = 1.38, p = 0.168.",
+"kind": "z",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; z = 0.52, p = .99, which we return to below.",
+"kind": "z",
+"error": true
+},
+{
+"text": "The groups differed, r(89) = .01, p = 0.925.",
+"kind": "r",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(329) = 0.27, p = 0.99).",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (z = 0.21, p = .83).",
+"kind": "z",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; r(348) = .12, p = .007, which we return to below.",
+"kind": "r",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(112) = −0.708, p = 0.48.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(1, 69) = 0.01; p = .09.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(141) = .17, p = .042).",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found F(2, 67) = 2.570; p < .01.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(380) = −.03, p = 0.56, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(3, 20) = 3.91, p = .002, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(5, 21) = 3.884, p = 0.01).",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, F(3, 196) = 1.11, p < .05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(5, 104) = 1.14, 95% CI [0.10, 0.52], p = .344.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 14) = 0.239, p = .99).",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, r(332) = -.16, d = 0.31, p = 0.003.",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found z = 1.034; p = .48.",
+"kind": "z",
+"error": true
+},
+{
+"text": "We found z = 0.32; p = .75.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, F(2, 120) = 1.158, p = 0.10.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(138) = -0.38, p = .70.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (r(153) = .062, p = 0.99).",
+"kind": "r",
+"error": true
+},
+{
+"text": "We found t(142) = 0.10; p = .92.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found t(183) = -2.01; p = 0.28.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; z = -1.59, p = .11, which we return to below.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, t(272) = 0.759, p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ²(2, N = 834) = 2.14, p = .34.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, t(325) = 1.48, η2 = .04, p = .85.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found F(1, 229) = 10.442; p = .001.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(12) = -2.088, p = .084.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(30) = -1.353, p = 0.186.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(221) = 2.351, p = .001, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(388) = −3.48; p < 0.01.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(1, 17) = 0.15; p = .99.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(67) = .30, p = .012, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "This held after exclusions, F(5, 215) = 1.32, d = 0.31, p < 0.01.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(147) = 0.66, p = .51.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 167) = 2.90, p = .045.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found t(293) = −0.13; p = 0.897.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, r(396) = .03, p = .891.",
+"kind": "r",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(2, 220) = 1.06, p = .348, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found χ2(6) = 6.16; p = .122.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found z = −1.50; p = .13.",
+"kind": "z",
+"error": false
+},
+{
+"text": "We found t(90) = -1.13; p < 0.05.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (z = 0.21, p = .834).",
+"kind": "z",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(4, 277) = 0.46, p = .39.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(188) = -.19, p < 0.01).",
+"kind": "r",
+"error": false
+},
+{
+"text": "This held after exclusions, r(307) = −.09, η2 = .04, p = 0.296.",
+"kind": "r",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ²(4, N = 100) = 2.78, p = .595).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; z = 0.11, p = 0.990, which we return to below.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ²(1, N = 86) = 0.82, p = .365).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ2(4) = 1.02, p = .990, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(174) = 0.22, p = .83.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(5, 136) = 1.29, p < .001.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(123) = −1.50, p = .14.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, χ2(1) = 1.31, d = 0.31, p = .394.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(5, N = 566) = 9.12, d = 0.31, p = .10.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, F(5, 61) = 0.20, p < .05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found F(5, 237) = 0.65; p = 0.662.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(113) = 0.71, p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(194) = 2.96, 95% CI [0.10, 0.52], p = 0.003.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, t(30) = −0.749, 95% CI [0.10, 0.52], p = .036.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(3, 59) = 0.40, p = .753).",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(3, 25) = 4.23, p = 0.080.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ²(1, N = 222) = 3.40, p = .065, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found z = 0.403; p = .990.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(1, 239) = 7.11, p < 0.05).",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(315) = 0.17, p = 0.097).",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(326) = -3.32, p = .001, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, t(269) = 0.347, η2 = .04, p = .063.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(4, N = 82) = 3.55, η2 = .04, p = 0.470.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ²(7, N = 95) = 7.41, p = .04.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(5, 287) = 0.652, p = .660).",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 86) = 0.85, p = .139).",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(83) = −4.56, p < .05.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(347) = 0.26, p = 0.090, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(358) = 0.14, p = .889, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(2, 51) = 4.87, p = .04.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(4, 113) = 0.26, p = 0.903, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(233) = 1.72, p < 0.05, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(367) = 2.14; p = .03.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(5, 270) = 0.50, η2 = .04, p = 0.068.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(5, 142) = 0.57, 95% CI [0.10, 0.52], p = .723.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found χ2(1) = 3.25; p = .02.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(59) = −0.08, p = .94, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(325) = −0.42, p = 0.06).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(174) = -1.16, d = 0.31, p = 0.248.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(5, 259) = 0.88, p = .990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(1, 295) = 1.26, p = .263.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(10) = 0.49, p = .99).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(278) = 0.41, 95% CI [0.10, 0.52], p = .68.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, z = 0.16, η2 = .04, p < 0.001.",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ²(3, N = 215) = 2.76, p = .43.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, F(3, 110) = 2.75, p = .005.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(3, 265) = 1.67, p = .17).",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(321) = 1.54, p = .04, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, r(131) = .14, d = 0.31, p = .11.",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(300) = −0.465; p < .001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(5, 207) = 1.70, p = .14).",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(2, 190) = 3.89, p = 0.14.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(2, 278) = 0.05, p = .95.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, z = −0.11, p = .990.",
+"kind": "z",
+"error": true
+},
+{
+"text": "This held after exclusions, F(2, 89) = 1.19, 95% CI [0.10, 0.52], p = .31.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, χ²(5, N = 362) = 0.81, η2 = .04, p = 0.99.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "The groups differed, t(319) = −0.40, p = 0.689.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found r(380) = .06; p = 0.61.",
+"kind": "r",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(3, 148) = 3.96, p = 0.009, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, r(325) = -.15, p = 0.012.",
+"kind": "r",
+"error": true
+},
+{
+"text": "We found F(1, 261) = 0.295; p = 0.587.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ²(6, N = 254) = 8.918, p = .45.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(87) = -0.38, p = .705, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, z = 1.56, d = 0.31, p = 0.002.",
+"kind": "z",
+"error": true
+},
+{
+"text": "The groups differed, F(1, 30) = 7.99, p = .01.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(4, 151) = 3.234, p < 0.01, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, χ2(7) = 6.90, p = .439.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, t(308) = 0.83, d = 0.31, p = 0.990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(232) = 0.42, p = .67.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(33) = -0.75, p = 0.056.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(176) = 0.59; p = .556.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(196) = -0.103, p = 0.99).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(96) = -1.71, d = 0.31, p = .09.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, χ2(6) = 5.31, p = .16.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found χ2(2) = 0.59; p = .745.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, z = -0.27, p < 0.001.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(98) = 1.22, p = .225).",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 295) = 2.26, p = 0.627).",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ²(1, N = 882) = 0.39, p = 0.532.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(66) = 1.14, p = .119).",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(1, 126) = 0.82, p = 0.367.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, t(311) = 2.01, p = .26.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, F(1, 213) = 0.30, η2 = .04, p = .584.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ2(1) = 5.118, p = .002.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ2(4) = 1.76, p = 0.78.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ2(4) = 1.91, p = .990).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, F(2, 26) = 0.45, d = 0.31, p = .64.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(95) = 0.43, p = .210).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, F(3, 20) = 1.80, η2 = .04, p = .18.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(4, 85) = 2.799, p = .09.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found t(143) = -0.80; p = 0.425.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(239) = -0.59, p = 0.99.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, χ2(4) = 0.840, p = .933.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found χ²(5, N = 381) = 7.12; p < 0.001.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(165) = 0.011, p = 0.991, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ²(7, N = 229) = 4.28, p < .01).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, F(1, 13) = 0.48, η2 = .04, p = .501.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found χ2(2) = 6.43; p = .03.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found F(5, 188) = 1.60; p = .162.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(314) = 2.134, p = .064).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, F(4, 88) = 0.66, d = 0.31, p = .621.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, z = 0.28, p = 0.234.",
+"kind": "z",
+"error": true
+},
+{
+"text": "We found t(346) = 1.49; p = .14.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 191) = 2.07, p = 0.07.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(29) = 0.48, p = .63.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(4, 184) = 0.435, p = .990).",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(3, 213) = 0.81, η2 = .04, p = 0.49.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(379) = 0.57, p = 0.295).",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(320) = -1.88, p = .06.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(1, 295) = 4.40; p = .22.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, z = -1.16, 95% CI [0.10, 0.52], p = 0.246.",
+"kind": "z",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(2, 243) = 0.12, p = 0.079, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(354) = -.01, p = .85).",
+"kind": "r",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ2(6) = 4.58, p = .190, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, F(1, 76) = 11.52, 95% CI [0.10, 0.52], p = 0.001.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(4, 265) = 0.64, p = 0.990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, r(199) = .16, p = .02.",
+"kind": "r",
+"error": false
+},
+{
+"text": "This held after exclusions, F(3, 157) = 0.91, η2 = .04, p = 0.054.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; z = 1.426, p = 0.154, which we return to below.",
+"kind": "z",
+"error": false
+},
+{
+"text": "We found z = 1.04; p = .149.",
+"kind": "z",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(95) = -.108, p = 0.29, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "The groups differed, χ²(3, N = 735) = 3.99, p = 0.121.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found χ²(3, N = 355) = 4.58; p = .21.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found z = 0.36; p = .35.",
+"kind": "z",
+"error": true
+},
+{
+"text": "We found t(286) = -0.06; p = .95.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (z = -0.834, p < 0.05).",
+"kind": "z",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 290) = 3.032, p = 0.03.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found t(96) = −0.57; p = .922.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(127) = 1.093, p = .276, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(1, 25) = 0.10, η2 = .04, p = 0.990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found t(53) = −5.72; p < .001.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, z = 0.13, 95% CI [0.10, 0.52], p = .990.",
+"kind": "z",
+"error": true
+},
+{
+"text": "The groups differed, F(1, 68) = 0.34, p = .56.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(219) = 0.11, p = 0.101, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found χ2(3) = 5.47; p = 0.140.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found χ²(5, N = 723) = 2.38; p = .407.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(5, 155) = 2.526, p = 0.03, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(143) = -1.71, p = 0.547.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found F(3, 10) = 1.54; p = 0.26.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(391) = -0.27, p = 0.990).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(16) = 0.85, 95% CI [0.10, 0.52], p = .408.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(5, 197) = 0.69, p = 0.07.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, χ²(4, N = 540) = 8.02, p = .091.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, t(169) = 0.37, d = 0.31, p = .37.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(207) = 0.23, p = 0.818).",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ2(2) = 1.36, p = .243).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(345) = 1.93, p = .05.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(66) = −0.258, p < .05, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(385) = -1.58; p = 0.11.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ2(7) = 19.169; p = 0.046.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ²(7, N = 298) = 5.33, p = 0.620).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (z = -0.19, p = 0.99).",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ2(3) = 1.29, p = .73.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, z = -2.15, p = .019.",
+"kind": "z",
+"error": true
+},
+{
+"text": "We found t(183) = -0.14; p = 0.889.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(3, 268) = 1.063, p = .183).",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(165) = −0.43, p = 0.67).",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ2(7) = 16.14; p = 0.001.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(79) = 2.55, p = .01).",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(269) = -0.15, p = .09).",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found z = -2.202; p = 0.028.",
+"kind": "z",
+"error": false
+},
+{
+"text": "This held after exclusions, F(3, 122) = 2.12, 95% CI [0.10, 0.52], p = .597.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ²(3, N = 203) = 5.92, p = 0.116).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(126) = -0.724, p < 0.001).",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(107) = -2.68; p = .009.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, χ2(5) = 3.80, η2 = .04, p = 0.936.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, r(73) = .06, p = .609.",
+"kind": "r",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ²(6, N = 513) = 4.09, p = 0.99).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(349) = 1.44, p = .151.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found z = -2.17; p = 0.009.",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(127) = 0.71, p = 0.479.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(4, 63) = 3.21; p = 0.03.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(292) = -2.04, p = .04, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(4, 274) = 0.12, d = 0.31, p = 0.098.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found t(213) = 0.25; p = .80.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ²(4, N = 656) = 1.87, p = .990.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(248) = 0.65, p = 0.516, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(83) = 0.86, p < 0.05.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found r(163) = −.188; p = 0.02.",
+"kind": "r",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 74) = 1.00, p = .11.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ²(5, N = 626) = 5.86, p = .320.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; r(257) = -.19, p = 0.001, which we return to below.",
+"kind": "r",
+"error": true
+},
+{
+"text": "This held after exclusions, F(2, 26) = 0.252, η2 = .04, p = .78.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(178) = 1.25, p < .001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(290) = 1.98; p = .05.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, t(164) = -1.65, d = 0.31, p < 0.001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(39) = 1.042; p = .30.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ2(2) = 2.44; p = .99.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, r(362) = -.13, p = .01.",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(60) = 1.55; p = .04.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(263) = 1.44; p = 0.151.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found t(212) = 0.35; p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(70) = -0.09, 95% CI [0.10, 0.52], p = 0.929.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(2, 204) = 0.18, η2 = .04, p = .99.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ2(2) = 1.26, p = .533.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(62) = -0.82, p = .125).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(215) = 2.03, η2 = .04, p = 0.044.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 268) = 1.23, p = .990).",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(1, 285) = 0.12, p = .729, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(1, 128) = 1.45, p < 0.001, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ2(5) = 3.735, p = .59, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(61) = 0.419, p < .05.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(283) = -0.74; p = .460.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, χ²(6, N = 274) = 6.15, p = .041.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, t(159) = 1.86, η2 = .04, p = .06.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found t(261) = −0.15; p = .430.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(134) = 0.36, p = 0.72.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(155) = −0.93, p = .990, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, F(1, 175) = 1.75, p = 0.19.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(39) = -1.50, 95% CI [0.10, 0.52], p = 0.053.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, r(34) = -.05, p = .77.",
+"kind": "r",
+"error": false
+},
+{
+"text": "The groups differed, r(196) = .06, p = 0.201.",
+"kind": "r",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 21) = 0.33, p = 0.804.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, χ2(3) = 2.09, p = 0.166.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, F(2, 58) = 2.35, d = 0.31, p = 0.10.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found t(319) = 0.227; p = 0.990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found F(3, 145) = 12.30; p < 0.05.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found t(281) = 0.28; p = 0.99.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, z = 0.32, p = .749.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, z = -0.51, p < .01.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (z = 0.73, p = .47).",
+"kind": "z",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(245) = 1.37, p = 0.990).",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(221) = 0.37, p = 0.712.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ²(2, N = 808) = 1.28, p = 0.05, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, F(5, 33) = 3.17, d = 0.31, p = .02.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found z = 2.92; p = 0.001.",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(1, 293) = 0.07, p = .792.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, χ²(3, N = 899) = 1.94, d = 0.31, p = 0.185.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "The groups differed, χ²(3, N = 413) = 1.95, p = .58.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found t(176) = 0.51; p = 0.99.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(389) = .03, p = .554, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(353) = -0.04; p < 0.001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(385) = −0.40; p = 0.689.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 272) = 1.51, p < .05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(2, 199) = 6.28, p = .002.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(173) = -0.17, p = .270, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(4, 246) = 2.99, p = .02).",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(291) = 0.27, η2 = .04, p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(201) = -2.06, p < .05).",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(1, 93) = 0.03, p = 0.25.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(310) = .02, p = .72).",
+"kind": "r",
+"error": false
+},
+{
+"text": "This held after exclusions, F(3, 75) = 0.87, 95% CI [0.10, 0.52], p < .05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 163) = 0.628, p = .60.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(146) = 1.07, p = 0.076.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, r(327) = -.09, η2 = .04, p = .10.",
+"kind": "r",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(2, 222) = 1.360, p = .12, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, t(140) = -2.76, d = 0.31, p = .01.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, χ2(7) = 5.15, p = .990.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(185) = −0.290, p = .77.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; z = −0.76, p = .04, which we return to below.",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(3, 106) = 2.23, p = 0.09.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(279) = 1.74, p = .05).",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(5, 245) = 0.668, p = .648.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(4, 57) = 0.76, p = 0.046).",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(1, 182) = 3.95, p = .048.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(322) = 0.28, η2 = .04, p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(145) = −1.69, p = .093.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; z = -0.04, p = 0.99, which we return to below.",
+"kind": "z",
+"error": true
+},
+{
+"text": "This held after exclusions, r(314) = -.14, η2 = .04, p = 0.013.",
+"kind": "r",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ2(1) = 1.09, p = .741.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "The groups differed, t(169) = -0.48, p = 0.63.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(56) = -0.50, p = .990).",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(314) = -0.11, p = .912, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(14) = 0.23, p = .072.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ²(5, N = 83) = 3.87, p = 0.568.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, F(5, 129) = 1.58, 95% CI [0.10, 0.52], p = 0.27.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(4, 24) = 3.00, p = .04.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(160) = -0.75, p = 0.146, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(5, 20) = 1.01, p = .438).",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, z = 3.10, p < 0.001.",
+"kind": "z",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(150) = -1.82, p = 0.071, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(1, 185) = 3.61, 95% CI [0.10, 0.52], p = .157.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ²(1, N = 509) = 1.44, p = 0.23.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 279) = 2.49, p = .05).",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(122) = 1.20, p = .23.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(29) = -1.26, p = 0.06.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ2(2) = 1.49, p = .47).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found t(339) = −1.87; p = 0.021.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(244) = 0.090, p = .928.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, r(169) = −.07, d = 0.31, p = .05.",
+"kind": "r",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(1, 236) = 0.02, p = 0.89, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(388) = 0.486, p = 0.198).",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; z = -0.67, p = 0.50, which we return to below.",
+"kind": "z",
+"error": false
+},
+{
+"text": "This held after exclusions, F(3, 39) = 1.68, η2 = .04, p = .07.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, r(275) = .08, p = .184.",
+"kind": "r",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ²(7, N = 787) = 5.29, p = .99, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(322) = -1.56, p = .12.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(271) = 3.09, p = .001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, F(2, 140) = 0.36, 95% CI [0.10, 0.52], p = .70.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(63) = 2.24, p = 0.162, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(6, N = 761) = 5.81, d = 0.31, p = 0.44.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(3, 225) = 4.45, p = .002, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found t(254) = -1.135; p = .26.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(352) = −1.43, p = .036).",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(181) = 1.21, p = .23.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ2(1) = 0.02, p = .990, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "The groups differed, r(215) = .36, p < 0.001.",
+"kind": "r",
+"error": false
+},
+{
+"text": "This held after exclusions, t(294) = -1.21, 95% CI [0.10, 0.52], p = 0.364.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found F(3, 82) = 1.60; p = 0.20.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(69) = 1.03, p = .102).",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(199) = 0.17, p = 0.87).",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(104) = 1.54, p = .01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, z = -0.70, 95% CI [0.10, 0.52], p = 0.48.",
+"kind": "z",
+"error": false
+},
+{
+"text": "There was an effect of condition (r(29) = .27, p < .05).",
+"kind": "r",
+"error": true
+},
+{
+"text": "The groups differed, t(91) = 1.611, p = .111.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, r(263) = -.01, p = .990.",
+"kind": "r",
+"error": true
+},
+{
+"text": "This held after exclusions, F(2, 251) = 1.19, d = 0.31, p = .31.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(359) = -0.18, d = 0.31, p < .01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(46) = -1.89, p = .065.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ2(6) = 4.12; p = 0.990.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(3, 278) = 0.35, p = .79, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(4, 14) = 6.03, p = 0.001).",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(376) = 0.11, p = 0.912.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(5, 74) = 0.37, p < 0.001, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(193) = .065, p = 0.367, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(5, 146) = 3.10, p = 0.065).",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found F(3, 69) = 0.51; p = 0.68.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ²(7, N = 568) = 7.434, p = .99, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found t(88) = 2.51; p = 0.01.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ²(2, N = 181) = 0.29; p = .10.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, F(3, 196) = 1.59, η2 = .04, p = .193.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(181) = −1.04, p = .100, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(378) = 0.32, p = 0.749.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (z = -1.72, p = 0.02).",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(44) = 3.037, p < .01).",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(3, 104) = 0.69; p = 0.90.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(380) = −1.89, p = 0.060.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 69) = 0.65, p = .830).",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ²(3, N = 640) = 11.93, p = .008, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found z = 1.08; p = .990.",
+"kind": "z",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(1, 169) = 8.15, p = 0.005, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(176) = −0.41, d = 0.31, p = .33.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, F(1, 38) = 0.733, p = .397.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, z = 2.33, 95% CI [0.10, 0.52], p = 0.04.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(5, 248) = 1.80, p = 0.113).",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(298) = 0.41, p = 0.99, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(4, N = 246) = 3.73, d = 0.31, p = .444.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, F(5, 12) = 1.34, p = .17.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ2(7) = 1.980, p = .96, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 164) = 1.34, p = .016).",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(5, 167) = 1.89, p = .10).",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(127) = 0.94, p = 0.095, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(3, 79) = 0.74, p = 0.53, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, χ²(2, N = 240) = 1.81, 95% CI [0.10, 0.52], p = .65.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, t(102) = 3.11, d = 0.31, p < .05.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ2(6) = 6.22; p = .04.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found F(2, 273) = 0.86; p = .424.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, F(5, 26) = 0.42, p = .093.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, z = 1.451, p = .15.",
+"kind": "z",
+"error": false
+},
+{
+"text": "This held after exclusions, χ²(4, N = 719) = 15.03, η2 = .04, p < 0.001.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(3, 158) = 3.82, p = .011).",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(231) = 1.94, p = .03).",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(3, 255) = 2.223, p = 0.09, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(4, 214) = 0.76, p = .06.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(2, 97) = 0.34, p = 0.713, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ²(7, N = 99) = 8.29, p = .76, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ²(7, N = 876) = 7.287, p = .400.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, r(267) = −.16, p = .004.",
+"kind": "r",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(3, 50) = 3.12, p = 0.03.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; r(222) = .01, p < .05, which we return to below.",
+"kind": "r",
+"error": true
+},
+{
+"text": "We found r(222) = −.04; p = .551.",
+"kind": "r",
+"error": false
+},
+{
+"text": "As Table 2 shows, r(274) = .02, p = 0.370.",
+"kind": "r",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(18) = 0.67, p = 0.51, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, t(63) = -0.82, 95% CI [0.10, 0.52], p = .208.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ²(6, N = 487) = 11.40, p = .08, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; z = -2.23, p = 0.001, which we return to below.",
+"kind": "z",
+"error": true
+},
+{
+"text": "The groups differed, t(292) = −1.56, p = .120.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(1, 296) = 8.76, p < .001, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(3, 298) = 0.25, 95% CI [0.10, 0.52], p = 0.86.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (r(285) = .06, p = .146).",
+"kind": "r",
+"error": true
+},
+{
+"text": "The groups differed, t(215) = 2.13, p = .034.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(3, 152) = 0.79, p = 0.060).",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(198) = 3.12, p = .002).",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(225) = -0.75, p = 0.04.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(166) = −0.31, d = 0.31, p = .757.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, t(250) = 3.01, 95% CI [0.10, 0.52], p = 0.001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(351) = -0.78, p = 0.436.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(216) = -0.86, p < .01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(318) = -1.76, p = .08.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(3, 143) = 2.918, p = .03).",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(297) = -.13, p = 0.025, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "This held after exclusions, χ2(7) = 6.358, η2 = .04, p = 0.798.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found t(34) = -2.219; p = .033.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(240) = 2.211, p < .001).",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(5, 233) = 2.981, p = .013.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(175) = 2.56, 95% CI [0.10, 0.52], p = .03.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(4, 197) = 0.81, p = .52).",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(2, 150) = 0.115, p < 0.001.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(2, N = 466) = 0.11, d = 0.31, p = .95.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, r(80) = -.066, p < 0.05.",
+"kind": "r",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(99) = -0.96, p = 0.339).",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(2, 174) = 0.04, p = .298.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(1, 233) = 0.03, p = .86, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(370) = -1.83, p = .180, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(55) = 0.39; p = 0.70.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(4, 76) = 0.727, d = 0.31, p < 0.05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found r(174) = -.10; p = .19.",
+"kind": "r",
+"error": false
+},
+{
+"text": "The groups differed, t(362) = 0.71, p = .78.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found χ2(4) = 9.93; p = 0.042.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, t(36) = −0.98, η2 = .04, p = .167.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found χ²(7, N = 262) = 3.724; p = 0.81.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, t(217) = −3.28, p = 0.012.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(195) = -.15, p = 0.04).",
+"kind": "r",
+"error": false
+},
+{
+"text": "As Table 2 shows, r(27) = -.09, p < 0.001.",
+"kind": "r",
+"error": true
+},
+{
+"text": "This held after exclusions, t(212) = 4.93, η2 = .04, p < .05.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(2, 248) = 1.02, η2 = .04, p = .990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(201) = 0.50, p = 0.62.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(4, 125) = 0.59, 95% CI [0.10, 0.52], p = 0.99.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found χ2(7) = 4.29; p = 0.746.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 238) = 3.09, p = 0.086).",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, t(343) = 0.65, d = 0.31, p = 0.516.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(117) = −0.76, p = 0.055, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found F(1, 139) = 0.25; p = .62.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ2(6) = 1.865, p = .99.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(230) = -1.40, p = .16, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; r(39) = -.03, p = 0.436, which we return to below.",
+"kind": "r",
+"error": true
+},
+{
+"text": "The groups differed, t(81) = 0.76, p = .449.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(362) = 1.13, p = .42).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(2, N = 123) = 5.67, 95% CI [0.10, 0.52], p = .059.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, t(355) = 0.03, η2 = .04, p < .001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(63) = 0.85, p = 0.399, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(328) = 0.36, p = 0.99).",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(380) = 0.30, p = .76.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, χ²(6, N = 626) = 8.60, p = 0.48.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(74) = -1.05, p = .297.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, z = 1.81, η2 = .04, p < .01.",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(3, 183) = 2.19, p = 0.09.",
+"kind": "F",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ2(2) = 2.69, p = .417, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found r(108) = .09; p = 0.35.",
+"kind": "r",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(77) = -0.96, p = .11.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (z = 1.63, p = .10).",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, t(155) = -0.69, p = 0.246.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(280) = 3.12, p = .002).",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(3, 17) = 1.34, p = .46).",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(124) = -1.45, p = .15, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(2, 16) = 4.33, p = .19, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, χ²(1, N = 65) = 4.16, p = .04.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(1, 115) = 0.504, p < .001).",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, t(282) = -1.09, 95% CI [0.10, 0.52], p = .277.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(310) = −0.61, p = .858, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(40) = 0.21, p = .835.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ2(6) = 18.38; p = .002.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(366) = -.11, p < .05).",
+"kind": "r",
+"error": false
+},
+{
+"text": "The groups differed, F(3, 222) = 1.027, p = .61.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 97) = 1.357, p = .261.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found t(157) = 0.83; p < 0.01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(362) = -0.660, p = 0.510.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(187) = -0.47, p < .05, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(328) = -0.30, 95% CI [0.10, 0.52], p = 0.76.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(2, 45) = 2.381, p = .06.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(1, 189) = 2.38, p = .12, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found F(1, 114) = 1.24; p < .001.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found χ²(7, N = 195) = 4.23; p = .75.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found t(320) = 0.11; p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ2(6) = 4.22, p = 0.647).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, χ²(6, N = 209) = 5.33, d = 0.31, p = .24.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (z = 2.28, p = .023).",
+"kind": "z",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(1, 288) = 0.91, p < 0.05).",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(239) = -1.24, p = 0.22.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, χ²(6, N = 277) = 2.83, p < .01.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, χ²(4, N = 541) = 12.20, d = 0.31, p = .02.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(79) = -0.08, p < .001).",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found F(1, 164) = 1.21; p = 0.27.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, r(315) = .09, 95% CI [0.10, 0.52], p = 0.28.",
+"kind": "r",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(2, 24) = 0.01, p = 0.99, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found F(3, 74) = 3.53; p = .06.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(2, 189) = 3.85, 95% CI [0.10, 0.52], p = .023.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ²(4, N = 115) = 6.66, p = .24.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(110) = -0.27, p = .79, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(128) = -0.83, p = .99.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found r(186) = .163; p = 0.025.",
+"kind": "r",
+"error": false
+},
+{
+"text": "The groups differed, χ²(1, N = 700) = 2.21, p = 0.031.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(97) = -0.61, p = 0.543).",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found t(350) = -1.48; p = 0.85.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(343) = −0.34, p = .73, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, χ²(2, N = 606) = 1.53, 95% CI [0.10, 0.52], p = 0.047.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, χ2(4) = 3.60, p = .463.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ2(2) = 1.76, p = .03, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found t(193) = -0.459; p = 0.647.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found t(185) = 1.18; p = .062.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, F(3, 224) = 4.77, d = 0.31, p < .01.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, F(4, 15) = 1.40, p = 0.714.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(2, 88) = 0.70, p = .50.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, t(281) = 1.63, p = 0.001.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(198) = −0.652, p = 0.515, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(1, 129) = 3.87, p = .01.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, t(97) = −0.71, d = 0.31, p = 0.479.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(157) = 0.23, p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 76) = 1.01, p = 0.39.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(372) = 0.253, p = 0.990).",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(334) = -0.63, p = 0.529).",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(3, 258) = 0.41, p = 0.085.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(145) = .28, p < .05, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(216) = -2.28; p = .017.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(2, 253) = 2.624, p = 0.074.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(3, 11) = 1.23, p < .05).",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found t(58) = −2.369; p = .02.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ2(7) = 4.60, p < 0.001, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, r(357) = -.01, p = .850.",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(65) = 0.45; p < .05.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(1, 83) = 0.92, p = .34.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 257) = 0.01, p < 0.01.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, t(191) = 2.07, d = 0.31, p = .040.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(348) = −0.17, p < .01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found F(1, 100) = 0.03; p = .863.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, F(1, 243) = 0.221, p = .192.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found F(2, 154) = 3.453; p = 0.03.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ²(1, N = 694) = 0.16, p = .990.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(5, 166) = 0.70, p = 0.624.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found F(1, 153) = 2.17; p < 0.001.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(3, 280) = 0.60, η2 = .04, p = 0.615.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(4, 112) = 0.85, p = .06).",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found F(1, 80) = 0.20; p = .656.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (z = 0.49, p = 0.99).",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, z = -2.66, p = 0.008.",
+"kind": "z",
+"error": false
+},
+{
+"text": "This held after exclusions, z = -1.715, η2 = .04, p < 0.001.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(4, 291) = 2.92, p = 0.02).",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, t(380) = -0.14, p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(169) = .16, p = 0.04, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(60) = 2.37, p < .01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(240) = -0.68; p = .497.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(4, 216) = 4.22, p = .017.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, t(25) = 0.93, d = 0.31, p = .361.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found t(26) = -0.77; p = .224.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(348) = 6.27, p < 0.05, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(58) = -0.06, p = .11.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, F(1, 96) = 1.66, p = .20.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, t(102) = 1.46, d = 0.31, p = .054.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(117) = −2.05, d = 0.31, p = 0.04.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(3, 293) = 1.46; p = 0.990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found t(260) = 0.72; p = .47.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, r(335) = .021, p < .05.",
+"kind": "r",
+"error": true
+},
+{
+"text": "This held after exclusions, t(228) = -0.86, d = 0.31, p = 0.39.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(3, 36) = 1.68, p < .05).",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, χ2(3) = 5.34, p = 0.15.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, χ2(3) = 1.84, η2 = .04, p = .960.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(131) = 0.24, p = .811.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, z = -2.38, p = 0.012.",
+"kind": "z",
+"error": true
+},
+{
+"text": "The groups differed, r(23) = -.08, p = 0.70.",
+"kind": "r",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(1, 23) = 2.89, p = .031).",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, χ2(2) = 1.68, p = .43.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, t(229) = −0.90, p = .99.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 57) = 1.81, p = .156.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found F(4, 18) = 2.59; p = 0.19.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(12) = 2.88, p = 0.01).",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, z = 0.49, η2 = .04, p = .99.",
+"kind": "z",
+"error": true
+},
+{
+"text": "This held after exclusions, F(3, 176) = 0.27, 95% CI [0.10, 0.52], p = 0.847.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, r(101) = .170, 95% CI [0.10, 0.52], p = 0.22.",
+"kind": "r",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(60) = -.047, p = 0.717).",
+"kind": "r",
+"error": false
+},
+{
+"text": "This held after exclusions, F(4, 127) = 2.35, 95% CI [0.10, 0.52], p = .019.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, t(61) = 2.65, d = 0.31, p = .010.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, t(15) = -2.31, p = 0.01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(251) = .05, p = 0.43).",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(10) = −0.43; p = .990.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ2(6) = 4.07, p = .667, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, t(87) = -0.25, 95% CI [0.10, 0.52], p < .05.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ²(5, N = 805) = 1.09, p = .955, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, F(2, 184) = 1.11, p < .05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; z = 0.93, p = .35, which we return to below.",
+"kind": "z",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ²(3, N = 458) = 0.39, p = .293).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, χ2(4) = 8.92, η2 = .04, p = 0.06.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, z = −2.00, p = 0.004.",
+"kind": "z",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(307) = 1.30, p = 0.19.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(5, 239) = 2.70, p < .001, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 170) = 0.52, p = 0.669.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(166) = -2.38, p = .01).",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, F(2, 272) = 1.594, p = .205.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, t(178) = -2.25, p = .164.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; r(167) = -.082, p = .29, which we return to below.",
+"kind": "r",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(2, 260) = 1.232, p < .001).",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found χ²(1, N = 733) = 0.08; p = .78.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found r(183) = -.16; p = .01.",
+"kind": "r",
+"error": true
+},
+{
+"text": "The groups differed, F(5, 228) = 0.30, p = .913.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, χ²(3, N = 304) = 2.59, p = 0.745.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, r(206) = -.07, d = 0.31, p = .315.",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(139) = 0.09; p = .29.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(1, 255) = 0.11, p = 0.74, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, z = 0.94, 95% CI [0.10, 0.52], p = .56.",
+"kind": "z",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(9) = 3.52, p = .01, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(190) = 0.52, p = 0.07, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(137) = -0.79, p = .431, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, χ²(2, N = 537) = 4.36, d = 0.31, p = 0.67.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, χ2(6) = 9.464, η2 = .04, p = .15.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found t(353) = -0.28; p = .380.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(172) = 0.46, η2 = .04, p = 0.65.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found F(4, 75) = 0.66; p = .990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "We found χ2(7) = 9.20; p = .239.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ2(3) = 1.17, p = .09.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, t(166) = -0.46, d = 0.31, p = 0.646.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(238) = 0.57, p < 0.001).",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, t(268) = -0.26, η2 = .04, p = 0.795.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(3, 220) = 0.157, p = .990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, χ²(6, N = 878) = 2.92, p = 0.82.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found r(198) = -.06; p = .99.",
+"kind": "r",
+"error": true
+},
+{
+"text": "The groups differed, χ2(3) = 14.57, p = .002.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 230) = 0.01, p < .05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(253) = 2.19, p = .03.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(5, 276) = 0.59, p = .99.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(24) = 0.08, p = .937.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, F(4, 269) = 1.87, p < 0.01.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(3, 216) = 5.02, p = 0.002.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found r(176) = .180; p = .026.",
+"kind": "r",
+"error": true
+},
+{
+"text": "There was an effect of condition (r(306) = −.04, p = .48).",
+"kind": "r",
+"error": false
+},
+{
+"text": "We found t(26) = -1.90; p = .01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, F(5, 232) = 1.48, d = 0.31, p = .20.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, z = -2.42, p = 0.083.",
+"kind": "z",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(3, 206) = 3.53, p = 0.02, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found t(262) = -1.488; p = .231.",
+"kind": "t",
+"error": true
+},
+{
+"text": "We found t(142) = 4.07; p < .001.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(4, 28) = 1.27, p = .99, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, F(1, 116) = 0.01, d = 0.31, p = 0.92.",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ2(6) = 12.783, p = .27).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found χ2(1) = 1.27; p = .260.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, F(4, 45) = 1.20, 95% CI [0.10, 0.52], p = 0.15.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, z = −0.51, p = 0.610.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, F(3, 245) = 0.281, p = .074.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, F(1, 196) = 0.044, p = 0.834.",
+"kind": "F",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(2, 264) = 0.05, p = .29.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(1, 84) = 0.74, p = .39.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found χ²(7, N = 281) = 4.90; p < .01.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, z = 1.55, p = 0.12.",
+"kind": "z",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(136) = -2.30, p = 0.128, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, t(81) = −0.01, p = .992.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found χ2(1) = 0.19; p = 0.056.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "The groups differed, t(38) = -2.80, p = 0.01.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(73) = -0.87, p = 0.61, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(89) = -0.09, p = .93, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ²(4, N = 797) = 3.81, p = 0.22).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found t(347) = 1.55; p = .122.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(2, 93) = 4.27, p = 0.10, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, r(308) = -.13, p = 0.02.",
+"kind": "r",
+"error": false
+},
+{
+"text": "The groups differed, t(36) = 0.96, p = .869.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, F(1, 86) = 0.26, p = .61.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found t(88) = 0.52; p < 0.01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(59) = 0.31, p = .758.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(2, 290) = 0.61, 95% CI [0.10, 0.52], p < .05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(101) = 0.399, p = 0.69.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, z = 1.22, p < 0.01.",
+"kind": "z",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(294) = −1.47, p = 0.14, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(4, 51) = 0.44, p = .990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, χ2(5) = 2.535, 95% CI [0.10, 0.52], p = 0.77.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(1, 278) = 3.56, p = .020.",
+"kind": "F",
+"error": true
+},
+{
+"text": "As Table 2 shows, z = -0.47, p = 0.64.",
+"kind": "z",
+"error": false
+},
+{
+"text": "This held after exclusions, t(386) = -2.36, η2 = .04, p = 0.057.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(1, 87) = 0.524, p = .471).",
+"kind": "F",
+"error": false
+},
+{
+"text": "There was an effect of condition (F(4, 108) = 0.609, p = .187).",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, χ2(1) = 4.45, p = 0.035.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ²(4, N = 754) = 10.79, p = 0.036).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(330) = -0.83, p = 0.41.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(151) = -2.26, p = .04, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (F(5, 125) = 2.14, p = .065).",
+"kind": "F",
+"error": false
+},
+{
+"text": "This held after exclusions, r(220) = −.11, 95% CI [0.10, 0.52], p = 0.25.",
+"kind": "r",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(285) = 1.84, p = .07.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, t(329) = 0.97, d = 0.31, p = 0.84.",
+"kind": "t",
+"error": true
+},
+{
+"text": "As Table 2 shows, t(179) = −1.17, p = .244.",
+"kind": "t",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; χ²(5, N = 183) = 12.55, p = 0.018, which we return to below.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(126) = -1.35, p = .18, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(2, 136) = 0.48, d = 0.31, p = .990.",
+"kind": "F",
+"error": true
+},
+{
+"text": "This held after exclusions, z = −0.235, η2 = .04, p = .814.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, χ²(1, N = 614) = 1.618, p = .010.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "The groups differed, F(3, 197) = 0.48, p = 0.70.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found F(4, 120) = 0.80; p = .15.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ²(2, N = 891) = 1.11, p = 0.57).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "This held after exclusions, r(26) = .18, d = 0.31, p = 0.046.",
+"kind": "r",
+"error": true
+},
+{
+"text": "We found z = −2.28; p = .02.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, F(4, 249) = 1.11, p = .106.",
+"kind": "F",
+"error": true
+},
+{
+"text": "There was an effect of condition (z = -1.14, p = .25).",
+"kind": "z",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(2, 277) = 3.61, p = .001.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ2(7) = 9.09, p = 0.25, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(285) = −0.18, p = .99, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(249) = 1.51, p = .132, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ2(1) = 2.55, p = 0.045).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "We found z = 2.43; p = .015.",
+"kind": "z",
+"error": false
+},
+{
+"text": "As Table 2 shows, F(5, 299) = 0.74, p < 0.05.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(4, 119) = 2.98, p = .022, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found z = 0.38; p = .990.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (χ²(7, N = 592) = 7.02, p = .43).",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "The groups differed, t(365) = -0.85, p = .030.",
+"kind": "t",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(357) = 1.80, p = 0.073).",
+"kind": "t",
+"error": false
+},
+{
+"text": "There was an effect of condition (χ2(1) = 0.58, p = .704).",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "This held after exclusions, t(264) = 1.100, 95% CI [0.10, 0.52], p = 0.27.",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found z = 0.556; p = .17.",
+"kind": "z",
+"error": true
+},
+{
+"text": "There was an effect of condition (t(348) = 0.80, p = .424).",
+"kind": "t",
+"error": false
+},
+{
+"text": "We found r(24) = -.11; p = 0.059.",
+"kind": "r",
+"error": true
+},
+{
+"text": "We found z = -1.69; p = .09.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, χ2(2) = 5.78, p = .079.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(387) = -1.12, p = 0.263, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "As Table 2 shows, χ2(1) = 1.03, p < 0.001.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "The groups differed, χ2(6) = 6.16, p = .406.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "We found t(121) = −1.896; p < .01.",
+"kind": "t",
+"error": true
+},
+{
+"text": "This held after exclusions, χ2(5) = 4.09, d = 0.31, p = .54.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; t(319) = 2.56, p = 0.07, which we return to below.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(179) = 0.45, p = .653, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "The groups differed, χ²(3, N = 834) = 3.20, p = .099.",
+"kind": "chi2",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; χ²(1, N = 754) = 1.36, p = .244, which we return to below.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "There was an effect of condition (t(286) = 1.568, p = 0.025).",
+"kind": "t",
+"error": true
+},
+{
+"text": "The groups differed, χ²(6, N = 653) = 6.24, p = .397.",
+"kind": "chi2",
+"error": false
+},
+{
+"text": "Scores were higher in the second wave; F(3, 219) = 1.55, p < .01, which we return to below.",
+"kind": "F",
+"error": true
+},
+{
+"text": "The groups differed, t(206) = 0.66, p = 0.51.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, F(3, 198) = 3.054, 95% CI [0.10, 0.52], p = .02.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(2, 22) = 1.59, p = 0.226, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "We found F(1, 11) = 0.54; p = .24.",
+"kind": "F",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; F(5, 187) = 1.00, p = 0.42, which we return to below.",
+"kind": "F",
+"error": false
+},
+{
+"text": "The groups differed, r(213) = .009, p = 0.259.",
+"kind": "r",
+"error": true
+},
+{
+"text": "As Table 2 shows, z = −2.27, p = .02.",
+"kind": "z",
+"error": false
+},
+{
+"text": "The groups differed, t(149) = 0.87, p = .106.",
+"kind": "t",
+"error": true
+},
+{
+"text": "Scores were higher in the second wave; t(326) = 0.99, p = 0.32, which we return to below.",
+"kind": "t",
+"error": false
+},
+{
+"text": "This held after exclusions, z = -2.32, d = 0.31, p = .001.",
+"kind": "z",
+"error": true
+}
+]

@@ -1,0 +1,21 @@
+import { CALCS, InputError } from '../engine/calc';
+import type { Calc, CalcOut } from '../engine/calc';
+import { toCsv } from '../engine/table';
+import { ENGINE_VERSION } from '../engine/types';
+import { viz } from './charts';
+import { $, button, download, field, h, kv, put, say, select, status } from './dom';
+/** Fills one calculator section that was rendered at build time with its text and formulas. */
+export function mountCalc(c: Calc, form: HTMLElement, out: HTMLElement) {
+  const inputs: Record<string, HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement> = {}, wraps: Record<string, HTMLElement> = {};
+  const values = () => Object.fromEntries(Object.entries(inputs).map(([k, e]) => [k, e.value])), visible = () => { for (const f of c.fields) if (f.when) wraps[f.id].hidden = !f.when[1].includes(inputs[f.when[0]].value); };
+  const run = () => { visible(); try { const v = values(), o = c.run(v); show(o, v); } catch (e) { if (!(e instanceof InputError)) throw e; put(out, h('p', { class: 'err' }, e.message)); } };
+  const show = (o: CalcOut, v: Record<string, string>) => { const used = c.fields.filter(f => !wraps[f.id].hidden).map(f => [f.label, f.options?.find(x => x[0] === v[f.id])?.[1] ?? v[f.id]]), rows = [['ProofGravity ' + ENGINE_VERSION, c.name], ...used, [o.main[0], o.main[1]], ...o.rows]; put(out, h('p', { class: 'dim', style: 'margin:0' }, o.main[0]), o.status ? h('p', { class: 'big', style: 'font-size:28px;margin:6px 0 18px' }, status(o.status), o.main[1] === 'Not possible as reported' ? h('span', { class: 'sr' }, o.main[1]) : null) : h('p', { class: 'big', style: 'margin:0 0 18px' }, o.main[1]), o.viz ? viz(o.viz) : null, h('p', { style: 'margin-top:18px' }, o.meaning), o.warn ? h('div', { class: 'note warn' }, h('p', null, o.warn)) : null, kv(o.rows), o.steps.length ? h('details', { class: 'finding', style: 'margin-top:18px' }, h('summary', null, h('span', { style: 'grid-column:1/3' }, h('b', null, 'Calculation steps')), h('span', { class: 'chev', 'aria-hidden': 'true' })), h('ol', null, o.steps.map(x => h('li', null, x)))) : null, h('div', { class: 'row', style: 'margin-top:20px' }, button('Download CSV', () => download(`${c.id}.csv`, toCsv(rows), 'text/csv')), button('Copy result', async e => { const b = e.currentTarget as HTMLButtonElement; try { await navigator.clipboard.writeText(rows.map(r => r.join(': ')).join('\n')); b.textContent = 'Copied'; } catch { b.textContent = 'Copying is blocked'; } setTimeout(() => b.textContent = 'Copy result', 1800); }))); };
+  put(form, h('div', { class: 'fields' }, c.fields.map(f => { const e = f.options ? select(f.options, f.value!, run) : f.long ? h('textarea', { value: f.value ?? '', rows: 4, oninput: run }) : h('input', { type: 'text', inputMode: 'decimal', autocomplete: 'off', value: f.value ?? '', oninput: run }); inputs[f.id] = e; return wraps[f.id] = field(f.label, e, f.hint, f.long ? 'wide' : undefined); })), h('p', { style: 'margin:20px 0 0' }, h('button', { class: 'link', type: 'button', onclick: () => { c.fields.forEach(f => inputs[f.id].value = f.value ?? ''); run(); say('Example values restored'); } }, 'Restore the example')));
+  run();
+}
+export function initLab() {
+  const secs = [...document.querySelectorAll<HTMLElement>('[data-calc]')], nav = [...document.querySelectorAll<HTMLAnchorElement>('[data-pick]')], pick = $<HTMLSelectElement>('#calc-select'), done = new Set<string>();
+  const show = (k: string) => { const c = CALCS.find(x => x.id === k) ?? CALCS[0]; secs.forEach(s => s.hidden = s.dataset.calc !== c.id); nav.forEach(a => a.toggleAttribute('aria-current', false)); nav.find(a => a.dataset.pick === c.id)?.setAttribute('aria-current', 'true'); pick.value = c.id; if (!done.has(c.id)) { done.add(c.id); const s = secs.find(x => x.dataset.calc === c.id)!; mountCalc(c, $('.form', s), $('.out', s)); } };
+  const from = () => show(location.hash.slice(1)); addEventListener('hashchange', from); pick.addEventListener('change', () => { history.replaceState(null, '', '#' + pick.value); show(pick.value); }); nav.forEach(a => a.addEventListener('click', e => { e.preventDefault(); history.replaceState(null, '', '#' + a.dataset.pick); show(a.dataset.pick!); })); from();
+  if (CALCS.some(c => c.id === location.hash.slice(1))) $('#lab').scrollIntoView();
+}

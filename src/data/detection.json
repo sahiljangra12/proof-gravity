@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-29",
+ "sentences": 800,
+ "withError": 400,
+ "notExtracted": 0,
+ "truePositive": 400,
+ "falseNegative": 0,
+ "falsePositive": 0,
+ "trueNegative": 400
+}

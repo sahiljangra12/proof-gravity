@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-29",
+ "total": 1384,
+ "passed": 1384,
+ "failed": 0,
+ "skipped": 0,
+ "groups": {
+  "cases": [
+   527,
+   0
+  ],
+  "content": [
+   14,
+   0
+  ],
+  "corpus": [
+   1,
+   0
+  ],
+  "distributions against SciPy": [
+   391,
+   0
+  ],
+  "calculators against SciPy and statsmodels": [
+   451,
+   0
+  ]
+ }
+}

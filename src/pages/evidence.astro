@@ -1,0 +1,9 @@
+---
+import Page from '../layouts/Page.astro';
+---
+<Page title="Claims and evidence" lead="Write down each claim, what supports it and what speaks against it. The tool finds candidates in a text. The verdict is yours."><div class="side"><div><label for="t">Find claims in a text (optional)</label><textarea id="t" rows="10"></textarea><div class="row" style="margin-top:16px"><button class="btn" id="go" type="button">Find claims</button><button class="btn" id="sample" type="button">Use the sample</button></div><div class="note"><p>Marks point to causal wording without a matching design, universal wording, and earlier work without a citation. They come from word patterns and miss context.</p></div></div><div id="out"></div></div></Page>
+<script>
+import { SAMPLE_PAPER } from '../data/cases'; import { findClaims, findSections } from '../engine/document'; import type { Claim } from '../engine/document'; import { claimView } from '../app/claimview'; import { $ } from '../app/dom';
+const t = $<HTMLTextAreaElement>('#t'), claims: Claim[] = [], draw = claimView($('#out'), claims, () => {}); const run = () => { const d = { name: 'Pasted text', pages: [t.value], method: 'Typed text', reliability: '' }, kept = claims.filter(c => c.status !== 'Not reviewed' || c.evidence || c.contradicts || c.location.start === undefined); claims.splice(0, claims.length, ...kept, ...findClaims(d, findSections(d)).filter(c => !kept.some(k => k.text === c.text))); claims.forEach((c, i) => { c.id = 'C' + String(i + 1).padStart(3, '0'); }); draw(); };
+$('#go').addEventListener('click', run); $('#sample').addEventListener('click', () => { t.value = SAMPLE_PAPER; run(); });
+</script>

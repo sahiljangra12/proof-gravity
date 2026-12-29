@@ -1,0 +1,21 @@
+---
+// Full-screen artwork. Each picture is computed from the engine or from this site's own example data.
+import { tPdf } from '../engine/dist';
+import { auditTable } from '../engine/data';
+import { isNa, parseCsv } from '../engine/table';
+import { SAMPLE_CSV } from '../data/cases';
+import { LIBRARY } from '../data/library';
+import refs from '../data/refs.json';
+const { kind } = Astro.props as { kind: 'tail' | 'data' | 'repro' | 'refs' }, W = 1600, H = 900;
+let out: any = {};
+if (kind === 'tail') { const X = (x: number) => 1160 + x * 98, Y = (y: number) => 720 - y * 1420, pts = Array.from({ length: 401 }, (_, i) => -9 + i * .05), p = (a: number, b: number) => pts.filter(x => x >= a && x <= b).map(x => `${X(x).toFixed(1)},${Y(tPdf(x, 28)).toFixed(1)}`).join('L'); out = { line: 'M' + p(-9, 11), a: `M${X(2.1)},720L${X(2.1)},${Y(tPdf(2.1, 28))}L${p(2.1, 11)}L${X(11)},720Z`, b: `M${X(-9)},720L${p(-9, -2.1)}L${X(-2.1)},${Y(tPdf(2.1, 28))}L${X(-2.1)},720Z`, x: X(2.1), ticks: [-2, -1, 0, 1, 2, 3, 4].map(t => [X(t), t]) }; }
+if (kind === 'data') { const t = parseCsv(SAMPLE_CSV), a = auditTable(t), seen = new Set<string>(), cw = 106, rh = 7.1; out = { names: t.columns.map((c, j) => [830 + j * cw, c]), cells: t.rows.flatMap((r, i) => { const k = r.join('|'), dup = seen.has(k); seen.add(k); return r.map((v, j) => ({ x: 830 + j * cw, y: 44 + i * rh, w: isNa(v) ? cw - 14 : 10 + (String(v).charCodeAt(0) * 7 + String(v).length * 9 + i * 13) % (cw - 34), c: dup ? 'var(--coral)' : isNa(v) ? 'var(--amber)' : j === 1 && Number(v) > 120 || String(v) === '2026-02-30' ? 'var(--coral)' : 'var(--ink)', o: dup || isNa(v) || j === 1 && Number(v) > 120 || String(v) === '2026-02-30' ? 1 : .34 })); }) }; void a; }
+if (kind === 'repro') { let s = 7; const u = () => (s = (s * 48271) % 2147483647) / 2147483647; out = { rows: Array.from({ length: 26 }, (_, i) => { const e = 960 + u() * 430, m = 40 + u() * 110, d = i === 8 ? 88 : i === 19 ? -66 : 0; return { y: 70 + i * 30, e, m, o: e + d, bad: !!d }; }) }; }
+if (kind === 'refs') { const K = Object.keys(refs.items), ax = LIBRARY.map((a, i) => ({ y: 70 + i * 40, a })), ry = (k: string) => 60 + K.indexOf(k) * (780 / (K.length - 1)); out = { ax, ry: K.map(ry), links: ax.flatMap(({ y, a }) => a.refs.map(r => `M860,${y}C1100,${y} 1160,${ry(r)} 1420,${ry(r)}`)) }; }
+---
+<svg class="art" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+{kind === 'tail' && <g><path d={out.a} fill="var(--blue)" /><path d={out.b} fill="var(--blue)" /><path d={out.line} fill="none" stroke="var(--ink)" stroke-width="2.5" /><line x1="0" x2={W} y1="720" y2="720" stroke="var(--line2)" />{out.ticks.map((t: number[]) => <g><line x1={t[0]} x2={t[0]} y1="720" y2="730" stroke="var(--line2)" /><text x={t[0]} y="756" text-anchor="middle" fill="var(--dim)" font-size="20">{String(t[1]).replace('-', '−')}</text></g>)}<line x1={out.x} x2={out.x} y1="430" y2="720" stroke="var(--ink)" stroke-width="1.5" /><text x={out.x + 14} y="450" fill="var(--ink)" font-size="26" font-weight="700">t(28) = 2.10</text><text x={out.x + 14} y="482" fill="var(--dim)" font-size="22">p = .045</text></g>}
+{kind === 'data' && <g>{out.names.map((n: any) => <text x={n[0]} y="32" fill="var(--dim)" font-size="15">{n[1]}</text>)}{out.cells.map((c: any) => <rect x={c.x} y={c.y} width={c.w} height="4.200" fill={c.c} opacity={c.o} />)}</g>}
+{kind === 'repro' && <g>{out.rows.map((r: any) => <g><line x1={r.e - r.m} x2={r.e + r.m} y1={r.y} y2={r.y} stroke="var(--ink)" opacity=".45" stroke-width="1.500" /><rect x={r.e - 5} y={r.y - 5} width="10" height="10" fill="var(--ink)" /><circle cx={r.o} cy={r.y} r="10" fill="none" stroke={r.bad ? 'var(--coral)' : 'var(--teal)'} stroke-width="2.500" />{r.bad && <line x1={r.e} x2={r.o} y1={r.y} y2={r.y} stroke="var(--coral)" stroke-width="2.500" />}</g>)}</g>}
+{kind === 'refs' && <g>{out.links.map((d: string) => <path d={d} fill="none" stroke="var(--ink)" opacity=".34" stroke-width="1.300" />)}{out.ax.map((a: any) => <rect x="852" y={a.y - 5} width="10" height="10" fill="var(--blue)" />)}{out.ry.map((y: number) => <circle cx="1420" cy={y} r="5" fill="var(--ink)" />)}</g>}
+</svg>

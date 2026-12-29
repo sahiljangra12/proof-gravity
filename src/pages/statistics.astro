@@ -1,0 +1,15 @@
+---
+import Page from '../layouts/Page.astro';
+import Tex from '../components/Tex.astro';
+import Refs from '../components/Refs.astro';
+import { CALCS } from '../engine/calc';
+---
+<Page title="Statistics lab" lead="Check a printed result, or work one out from summary numbers. Each calculator shows its formula, its assumptions and its limits.">
+<section class="two"><div><h2 style="margin-bottom:18px">Check a printed result</h2><label for="line">Sentence from a paper</label><textarea id="line" rows="5">The groups differed, t(28) = 2.10, p = .04. Sex mattered (χ²(1, N = 90) = 4.00, p = .046). The odds ratio was OR = 1.62 (95% CI 1.70 to 2.71).</textarea><p class="hint">Reads t, F, χ², r and z results, coefficients with SE, intervals, and counts with percentages.</p></div><div id="line-out" aria-live="polite"></div></section>
+<section class="block" id="lab"><h2>Calculators</h2><div class="labgrid"><nav aria-label="Calculators"><ul>{CALCS.map(c => <li><a href={'#' + c.id} data-pick={c.id}>{c.name}</a></li>)}</ul></nav><div class="labsel"><label for="calc-select">Calculator</label><select id="calc-select">{CALCS.map(c => <option value={c.id}>{c.name}</option>)}</select></div>
+<div>{CALCS.map((c, i) => <article data-calc={c.id} hidden={i > 0}><h3 class="ct">{c.name}</h3><p class="dim">{c.short}</p><div class="two" style="margin-top:26px"><div class="form"></div><div class="out" aria-live="polite"></div></div>
+<div class="two about"><div><h4>Formula</h4>{c.formula.map(f => <Tex f={f} />)}<h4>Assumptions</h4><ul>{c.assumptions.map(a => <li>{a}</li>)}</ul></div><div><h4>Common mistakes</h4><ul>{c.mistakes.map(a => <li>{a}</li>)}</ul><h4>Good for</h4><p>{c.use}</p><h4>Limits</h4><p>{c.limits}</p><h4>References</h4><Refs keys={c.refs} /></div></div></article>)}</div></div></section>
+</Page>
+<style is:global>.labgrid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:start}.labgrid nav{position:sticky;top:100px}.labgrid nav ul{list-style:none;padding:0;margin:0}.labgrid nav a{display:block;padding:8px 0 8px 14px;text-decoration:none;border-left:2px solid var(--line);color:var(--dim)}.labgrid nav li{margin:0}.labgrid nav a:hover{color:var(--ink)}.labgrid nav a[aria-current=true]{color:var(--ink);border-color:var(--ink);font-weight:700}.labsel{display:none}.ct{font-size:30px;text-transform:uppercase;margin-bottom:4px}.about{border-top:1px solid var(--line);margin-top:44px;padding-top:10px}.about h4{margin:22px 0 8px}
+@media(max-width:1000px){.labgrid{grid-template-columns:minmax(0,1fr)}.labgrid nav{display:none}.labsel{display:block}}</style>
+<script>import { initLab } from '../app/lab'; import { initLine } from '../app/line'; import { $ } from '../app/dom'; initLine($('#line'), $('#line-out')); initLab();</script>
