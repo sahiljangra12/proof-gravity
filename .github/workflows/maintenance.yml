@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions: { contents: write, actions: write, issues: write }
-    env: { GH_TOKEN: "${{ github.token }}", SITE: "https://sahiljangra12.github.io/proof-gravity/" }
+    env: { GH_TOKEN: "${{ github.token }}", SITE: "https://sahillab.com/proof-gravity" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - run: scripts/guard.sh
@@ -26,9 +26,9 @@ jobs:
         with: { node-version: 22 }
       - name: Live pages answer
         run: |
-          curl -fsS --retry 3 "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | cut -c6- > urls.txt
+          curl -fsSL --retry 3 "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | cut -c6- > urls.txt
           test "$(wc -l < urls.txt)" -ge 40
-          while read -r u; do curl -fsS --retry 3 -o /dev/null "$u" || { echo "broken: $u"; exit 1; }; done < urls.txt
+          while read -r u; do curl -fsSL --retry 3 -o /dev/null "$u" || { echo "broken: $u"; exit 1; }; done < urls.txt
           rm urls.txt
       - name: Refresh public notices on cited works
         run: |
@@ -62,7 +62,7 @@ jobs:
         run: python validation/python/make_reference.py --check | tee -a "$GITHUB_STEP_SUMMARY"
       - run: npm test
       - name: Browser tests on the live site
-        run: npx playwright install --with-deps chromium && LIVE_URL=https://sahiljangra12.github.io/proof-gravity/ npx playwright test --project=desktop --project=phone
+        run: npx playwright install --with-deps chromium && LIVE_URL=https://sahillab.com/proof-gravity/ npx playwright test --project=desktop --project=phone
       - name: Known weaknesses in dependencies
         run: npm audit --omit=dev --audit-level=high | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Reading list

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sahiljangra12.github.io/proof-gravity/schema/verification-1.0.json",
+  "$id": "https://sahillab.com/proof-gravity/schema/verification-1.0.json",
   "title": "ProofGravity verification record 1.0",
   "type": "object",
   "required": [

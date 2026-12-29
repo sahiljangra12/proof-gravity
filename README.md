@@ -2,7 +2,7 @@
 
 **Bringing claims back to evidence.** A division of Sahil Lab.
 
-Website: https://sahiljangra12.github.io/proof-gravity/
+Website: https://sahillab.com/proof-gravity/
 
 ProofGravity checks whether the numbers, data, references and methods in a paper hold together. It runs in the browser. Files are not uploaded, and uploaded code is never run.
 
