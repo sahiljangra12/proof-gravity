@@ -23,7 +23,7 @@ const csp = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<Header lab="proof-gravity" home={b} nav={MAIN.slice(1).map(([n, p]) => [n, b + p, cur(p, n)] as const)} groups={GROUPS.map((g) => [g.name, g.items.map((i) => [i.name, b + i.path, path === i.path] as const)] as const)} over search={b + 'library/'} searchLabel="Search the methods library" />
+<Header lab="proof-gravity" home={b} nav={MAIN.slice(1).map(([n, p]) => [n, b + p, cur(p, n)] as const)} groups={GROUPS.map((g) => [g.name, g.items.map((i) => [i.name, b + i.path, path === i.path] as const)] as const)} over search={b + 'library/'} searchLabel="Search ProofGravity" find="Search ProofGravity" />
 <main id="main"><slot /></main>
 <Footer lab="proof-gravity" about="Bringing claims back to evidence." groups={[...GROUPS.slice(0, 2), GROUPS[4]!, GROUPS[5]!].map((g, i) => [g.name, [...g.items.map((t) => [t.name, b + t.path] as const), ...(i === 3 ? [['Source code', 'https://github.com/sahiljangra12/proof-gravity'] as const] : [])]] as const)} themeId="theme">ProofGravity {ENGINE_VERSION}. Checks show whether numbers agree, not whether a study is true.</Footer>
 <script>

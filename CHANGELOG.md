@@ -1,5 +1,9 @@
 # Changelog
 
+## 30 December 2026
+
+Light and dark switch in the header. Search covers every page and forgives a typing slip. Chart labels stay clear of the heading, and the About page fits, on very small phones.
+
 ## 1.1.0 (29 December 2026)
 
 - New shared design with Sahil Labs and the other seven labs: a new logo, one typeface (Mona Sans), one header, menu and footer, one set of buttons and greys, and dark as the default. Layouts were checked from 320 to 2560 pixels. Data, calculations and page addresses are unchanged.

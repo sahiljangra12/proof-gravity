@@ -95,3 +95,4 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;v
 @media(max-width:640px){.cov>li{grid-template-columns:18px minmax(0,1fr)}.cov>li>:nth-child(3){grid-column:2}.plain{padding:16px;max-height:60vh}}
 td .link,th .link{min-height:28px;padding:0}.scroll .chart{min-width:0}
 .st[style*=flex-start] svg{width:20px;height:20px;margin-top:6px}
+.quote{overflow-wrap:anywhere}

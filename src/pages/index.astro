@@ -29,6 +29,7 @@ const b = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 .page2{padding:0 var(--pad);max-width:none;margin:0 auto}.try{border-top:1px solid var(--line);background:var(--up)}.try .page2{padding-top:90px;padding-bottom:90px}.try h2{margin-bottom:14px}.try input,.try textarea{background:var(--bg)}.block.first{margin-top:110px}.block.two h2{margin-bottom:18px}.page2>.block:last-child{margin-bottom:110px}.grp{display:grid;grid-template-columns:minmax(120px,1fr) minmax(0,5fr);gap:10px 40px;margin-top:44px}.grp h3{padding-top:20px;color:var(--dim);font-weight:400}
 @media(max-width:900px){.hero.panel{padding-top:480px;flex-direction:column;align-items:stretch;justify-content:flex-end;gap:22px}.ctl{width:100%}.ctl p{min-height:3.2em}.grp{grid-template-columns:minmax(0,1fr)}.grp h3{padding:0}.hero.panel>.art{height:520px}.panel:not(.hero)>.art{height:62%}}
 @media(max-width:640px){.panel:not(.hero)>.art{height:52%}.hero.panel{padding-bottom:32px;padding-top:350px}.hero.panel>.art{height:370px}.hero .btn{min-height:48px}.hero .row{gap:10px}}
+@media(max-width:360px){.panel:not(.hero)>.art{height:42%}}
 </style>
 <script>
 import { initGravity } from '../app/gravity'; import { initLine } from '../app/line'; import { $ } from '../app/dom';
