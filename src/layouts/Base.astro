@@ -1,6 +1,5 @@
 ---
-import '../styles/site.css';
-import Mark from '../components/Mark.astro';
+import '../styles/site.css'; import '../family/labs.css'; import mona from '../family/fonts/mona-latin.woff2?url'; import Header from '../family/Header.astro'; import Footer from '../family/Footer.astro';
 import { GROUPS, MAIN } from '../data/nav';
 import { ENGINE_VERSION } from '../engine/types';
 interface Props { title: string; description: string; index?: boolean }
@@ -19,23 +18,16 @@ const csp = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src
 <title>{full}</title><meta name="description" content={description} />{!index && <meta name="robots" content="noindex" />}
 <link rel="canonical" href={canon} /><link rel="icon" href={b + 'favicon.svg'} type="image/svg+xml" /><link rel="apple-touch-icon" href={b + 'branding/icon-180.png'} />
 <meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:url" content={canon} /><meta property="og:image" content={og} /><meta property="og:image:alt" content="ProofGravity. Bringing claims back to evidence." /><meta name="twitter:card" content="summary_large_image" />
-<meta name="theme-color" content="#08090c" /><link rel="preload" href={b + 'fonts/d-din-700.woff2'} as="font" type="font/woff2" crossorigin />
+<meta name="theme-color" content="#000000" /><link rel="preload" href={mona} as="font" type="font/woff2" crossorigin />
 <script is:inline src={b + 'theme.js'}></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top" id="top"><a class="brand" href={b}><Mark /><span>ProofGravity</span></a>
-<nav aria-label="Main">{MAIN.slice(1).map(([n, p]) => <a href={b + p} aria-current={cur(p, n) ? 'page' : undefined}>{n}</a>)}</nav>
-<button class="burger" id="burger" aria-label="Open the full menu" aria-haspopup="dialog"><span></span><span></span><span></span></button></header>
-<dialog class="menu" id="menu" aria-label="All pages"><button class="x" id="menu-x">Close</button>{GROUPS.map(g => <div><h2>{g.name}</h2><ul>{g.items.map(i => <li><a href={b + i.path} aria-current={path === i.path ? 'page' : undefined}>{i.name}</a></li>)}</ul></div>)}</dialog>
+<Header lab="proof-gravity" home={b} nav={MAIN.slice(1).map(([n, p]) => [n, b + p, cur(p, n)] as const)} groups={GROUPS.map((g) => [g.name, g.items.map((i) => [i.name, b + i.path, path === i.path] as const)] as const)} over search={b + 'library/'} searchLabel="Search the methods library" />
 <main id="main"><slot /></main>
-<footer class="end"><div class="cols"><a href={b + 'standards/'}>Standards</a><a href={b + 'corrections/'}>Corrections</a><a href={b + 'privacy/'}>Privacy</a><a href={b + 'help/'}>Help</a><a href="https://github.com/sahiljangra12/proof-gravity" rel="noopener">Source code</a><a href="https://sahillab.com/" rel="noopener">Sahil Lab</a><button class="theme" id="theme" type="button">Light mode</button></div><p>ProofGravity {ENGINE_VERSION}. A division of Sahil Lab. Checks show whether numbers agree, not whether a study is true.</p></footer>
+<Footer lab="proof-gravity" about="Bringing claims back to evidence." groups={[...GROUPS.slice(0, 2), GROUPS[4]!, GROUPS[5]!].map((g, i) => [g.name, [...g.items.map((t) => [t.name, b + t.path] as const), ...(i === 3 ? [['Source code', 'https://github.com/sahiljangra12/proof-gravity'] as const] : [])]] as const)} themeId="theme">ProofGravity {ENGINE_VERSION}. Checks show whether numbers agree, not whether a study is true.</Footer>
 <script>
-const top = document.getElementById('top')!, menu = document.getElementById('menu') as HTMLDialogElement, set = () => top.classList.toggle('solid', scrollY > 24);
-addEventListener('scroll', set, { passive: true }); set();
-document.getElementById('burger')!.addEventListener('click', () => menu.showModal()); document.getElementById('menu-x')!.addEventListener('click', () => menu.close());
-menu.addEventListener('click', e => { if (e.target === menu) menu.close(); });
-const tb = document.getElementById('theme')!, root = document.documentElement, lab = () => { tb.textContent = root.dataset.theme === 'light' ? 'Dark mode' : 'Light mode'; }; lab();
-tb.addEventListener('click', () => { root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; try { localStorage.setItem('pg-theme', root.dataset.theme!); } catch { /* storage is blocked */ } lab(); dispatchEvent(new Event('themechange')); });
+const root = document.documentElement, tb = document.getElementById('theme')!;
+tb.addEventListener('click', () => { root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; try { localStorage.setItem('pg-theme', root.dataset.theme!); } catch { /* storage is blocked */ } dispatchEvent(new Event('themechange')); });
 </script>
 </body></html>

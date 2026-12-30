@@ -1,6 +1,6 @@
 # Third-party notices
 
-D-DIN typeface, SIL Open Font License 1.1, see `public/fonts/D-DIN-LICENSE.txt`.
+Mona Sans typeface, SIL Open Font License 1.1, see `src/family/fonts/OFL.txt`.
 
 | Package | Version | Licence |
 | --- | --- | --- |
