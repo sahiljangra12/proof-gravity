@@ -1,5 +1,7 @@
 import { checkCi, checkCoef, checkPercent, checkTest } from './stats.ts';
 import type { Modifier, TestKind } from './stats.ts';
+import { checkTables } from './papertable.ts';
+import type { Coverage, TableCoverage } from './papertable.ts';
 import { finding } from './types.ts';
 import type { Finding, Location } from './types.ts';
 
@@ -33,13 +35,16 @@ const n = (s: string | undefined) => (s ?? '').replace(/\s+/g, '').replace(/^\+/
 export interface Extracted { kind: string; text: string; start: number; end: number }
 
 /** Finds reported statistics in running text and checks each one. */
-export function checkDocument(d: Doc): { findings: Finding[]; extracted: Extracted[] } {
+export interface Summary { status: Coverage; prose: number; inTables: number; tables: TableCoverage[]; notChecked: number }
+export function checkDocument(d: Doc): { findings: Finding[]; extracted: Extracted[]; coverage: Summary } {
   const t = normalise(joinPages(d)), out: Finding[] = [], ex: Extracted[] = [], used: Record<string, [number, number][]> = {};
   const clean = !/OCR/i.test(d.method), free = (g: string, a: number, b: number) => !(used[g] ??= []).some(([x, y]) => a < y && b > x);
   const add = (kind: string, m: RegExpExecArray, f: (loc: Location, mods: Modifier[]) => Finding | Finding[]) => {
     const a = m.index, b = a + m[0].length, g = kind === 'interval' ? 'interval' : kind === 'coefficient' ? 'coef' : 'test'; if (!free(g, a, b)) return; used[g].push([a, b]); ex.push({ kind, text: m[0].replace(/\s+/g, ' '), start: a, end: b });
     out.push(...[f(locate(d, a, b), modifiersIn(sentenceAt(t, a, b)))].flat());
   };
+  // Tables first, so a row that was read as a whole is not read again as running text.
+  const tab = checkTables(joinPages(d), (a, b) => locate(d, a, b), modifiersIn, clean); out.push(...tab.findings); for (const x of tab.tests) ex.push({ ...x, text: x.text.replace(/\s+/g, ' ') }); for (const s of tab.claimed) for (const g of ['test', 'coef']) (used[g] ??= []).push(s);
   const each = (re: RegExp, f: (m: RegExpExecArray) => void) => { let m; re.lastIndex = 0; while ((m = re.exec(t))) { f(m); if (!m[0]) re.lastIndex++; } };
   const mid = String.raw`(?:\s*[,;]\s*(?![pP]\b)[^;,.()]{0,45}(?:\.\d+)?[^;,.()]{0,12}){0,3}?\s*[,;(]?\s*`;
   const pv = (m: RegExpExecArray, k: number) => ({ op: (m[k] || '=') as '=' | '<' | '>', p: n(m[k + 1] ?? m[k + 2]) || undefined });
@@ -67,6 +72,9 @@ export function checkDocument(d: Doc): { findings: Finding[]; extracted: Extract
   let lone = 0; each(new RegExp(String.raw`(?<![A-Za-z])[pP]\s*(?:=|<|>)=?\s*(?:0?\.\d+)`, 'g'), m => { if (lone >= 25 || !free('test', m.index, m.index + m[0].length) || !free('interval', m.index, m.index + m[0].length) || !free('coef', m.index, m.index + m[0].length)) return; lone++; add('p', m, location => finding({ area: 'reporting', title: 'P-value without a test statistic', status: 'insufficient', severity: 'insufficient', reported: m[0], explanation: 'No test statistic with degrees of freedom was found next to this P-value, so it cannot be recomputed.', suggestion: 'Report the statistic, its degrees of freedom, the estimate and an interval.', location })); });
 
   const order = (f: Finding) => (f.location?.page ?? 0) * 1e7 + (f.location?.start ?? 0);
-  return { findings: out.sort((a, b) => order(a) - order(b)), extracted: ex.sort((a, b) => a.start - b.start) };
+  // What was looked at, so that "nothing found" is never mistaken for "everything is fine".
+  const lonely = out.filter(f => f.title === 'P-value without a test statistic').length, notChecked = tab.coverage.reduce((a, c) => a + c.notChecked, 0) + lonely, judged = out.filter(f => ['consistent', 'consistent-rounding', 'potential', 'discrepancy', 'review'].includes(f.status) && f.area === 'statistics'), unread = out.filter(f => ['extraction', 'insufficient', 'unsupported'].includes(f.status)).length;
+  const status: Coverage = judged.some(f => ['potential', 'discrepancy', 'review'].includes(f.status)) ? 'review' : judged.length ? (notChecked || unread ? 'partial' : 'consistent') : notChecked || unread ? 'failed' : 'none';
+  return { findings: out.sort((a, b) => order(a) - order(b)), extracted: ex.sort((a, b) => a.start - b.start), coverage: { status, prose: ex.length - tab.tests.length, inTables: tab.tests.length, tables: tab.coverage, notChecked } };
 }
 export type { TestKind };

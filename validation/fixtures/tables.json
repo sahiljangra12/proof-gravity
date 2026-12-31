@@ -1,0 +1,2850 @@
+[
+{
+"id": "T001",
+"format": "tab",
+"kind": "r",
+"text": "Table 1. Results\nOutcome\tp\tr\tdf\nOutcome 1\t.936\t-0.01\t65\nOutcome 2\t.089\t0.28\t36\nOutcome 3\t.155\t0.21\t204",
+"errors": [
+0,
+0,
+1
+]
+},
+{
+"id": "T002",
+"format": "pipe",
+"kind": "z",
+"text": "Table 2. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | -2.85 | 0.004 |\n| Outcome 2 | 0.93 | 0.352 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T003",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & z \\\\\n\\midrule\nOutcome 1 & 0.441 & 0.77 \\\\\n\\midrule\nOutcome 2 & 0.222 & -1.22 \\\\\n\\midrule\nOutcome 3 & 0.749 & 1.04 \\\\\n\\midrule\nOutcome 4 & 0.881 & 0.15 \\\\\n\\midrule\nOutcome 5 & 0.037 & -2.09 \\\\\n\\midrule\nOutcome 6 & 0.376 & 2.43 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+1,
+0,
+0,
+1
+]
+},
+{
+"id": "T004",
+"format": "comma",
+"kind": "z",
+"text": "Table 4. Results\nOutcome\tp\tz\nOutcome 1\t,046\t1,25\nOutcome 2\t,464\t-1,78\nOutcome 3\t,011\t2,54\nOutcome 4\t,407\t0,83\nOutcome 5\t,184\t-1,33\nOutcome 6\t,012\t2,50",
+"errors": [
+1,
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T005",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 5. Results\nOutcome\tp\tdf\tχ²\nOutcome 1\t0.005\t3\t13.03\nOutcome 2\t0.007\t3\t12.08\nOutcome 3\t0.248\t2\t5.42\nOutcome 4\t0.006\t1\t7.58\nOutcome 5\t0.239\t6\t7.99",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T006",
+"format": "pipe",
+"kind": "z",
+"text": "Table 6. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | 2.72 | 0.007 |\n| Outcome 2 | 0.43 | 0.396 |\n| Outcome 3 | -0.81 | 0.418 |\n| Outcome 4 | -0.18 | 0.857 |\n| Outcome 5 | -0.07 | 0.944 |",
+"errors": [
+0,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T007",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & t \\\\\n\\midrule\nOutcome 1 & .034 & 138 & 2.14 \\\\\n\\midrule\nOutcome 2 & .424 & 295 & 0.80 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T008",
+"format": "comma",
+"kind": "r",
+"text": "Table 8. Results\nOutcome\tr\tp\tdf\nOutcome 1\t-0,10\t0,192\t170\nOutcome 2\t-0,16\t0,025\t193\nOutcome 3\t-0,08\t0,298\t169",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T009",
+"format": "tab",
+"kind": "t",
+"text": "Table 9. Results\nOutcome\tdf\tt\tp\nOutcome 1\t181\t-1.12\t0.264\nOutcome 2\t41\t-2.55\t0.015\nOutcome 3\t138\t1.22\t0.225\nOutcome 4\t264\t-0.92\t0.358\nOutcome 5\t61\t0.87\t0.388",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T010",
+"format": "pipe",
+"kind": "F",
+"text": "Table 10. Results\n\n| Outcome | F | df1 | df2 | p |\n|---|---|---|---|---|\n| Outcome 1 | 6.16 | 1 | 293 | .892 |\n| Outcome 2 | 1.19 | 5 | 224 | .315 |",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T011",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & z & p \\\\\n\\midrule\nOutcome 1 & -0.91 & 0.119 \\\\\n\\midrule\nOutcome 2 & -0.54 & 0.589 \\\\\n\\midrule\nOutcome 3 & -1.83 & 0.536 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+1
+]
+},
+{
+"id": "T012",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 12. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t0,65\t0,885\t3\nOutcome 2\t9,10\t0,059\t4\nOutcome 3\t9,35\t0,002\t1",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T013",
+"format": "tab",
+"kind": "F",
+"text": "Table 13. Results\nOutcome\tdf2\tdf1\tp\tF\nOutcome 1\t342\t5\t.004\t3.53\nOutcome 2\t355\t1\t.004\t8.43",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T014",
+"format": "pipe",
+"kind": "z",
+"text": "Table 14. Results\n\n| Outcome | p | z |\n|---|---|---|\n| Outcome 1 | 0.263 | -1.12 |\n| Outcome 2 | 0.073 | 1.79 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T015",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & r \\\\\n\\midrule\nOutcome 1 & 0.746 & 192 & 0.18 \\\\\n\\midrule\nOutcome 2 & 0.557 & 26 & -0.35 \\\\\n\\midrule\nOutcome 3 & 0.004 & 68 & 0.34 \\\\\n\\midrule\nOutcome 4 & 0.015 & 230 & -0.16 \\\\\n\\midrule\nOutcome 5 & 0.540 & 235 & 0.04 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T016",
+"format": "comma",
+"kind": "F",
+"text": "Table 16. Results\nOutcome\tdf1\tdf2\tp\tF\nOutcome 1\t4\t140\t,011\t3,37\nOutcome 2\t3\t146\t,979\t4,30\nOutcome 3\t3\t297\t,013\t3,66\nOutcome 4\t3\t246\t,330\t1,15",
+"errors": [
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T017",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 17. Results\nOutcome\tdf\tp\tχ²\nOutcome 1\t6\t0.024\t14.54\nOutcome 2\t2\t0.021\t7.72",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T018",
+"format": "pipe",
+"kind": "r",
+"text": "Table 18. Results\n\n| Outcome | r | df | p |\n|---|---|---|---|\n| Outcome 1 | -0.01 | 103 | 0.919 |\n| Outcome 2 | -0.17 | 145 | 0.040 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T019",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & $\\chi^2$ \\\\\n\\midrule\nOutcome 1 & .602 & 4 & 2.74 \\\\\n\\midrule\nOutcome 2 & .004 & 3 & 13.53 \\\\\n\\midrule\nOutcome 3 & .083 & 4 & 4.42 \\\\\n\\midrule\nOutcome 4 & .171 & 6 & 12.40 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+1,
+1
+]
+},
+{
+"id": "T020",
+"format": "comma",
+"kind": "F",
+"text": "Table 20. Results\nOutcome\tdf1\tp\tF\tdf2\nOutcome 1\t6\t0,510\t0,88\t253\nOutcome 2\t1\t0,584\t0,30\t338\nOutcome 3\t4\t0,007\t3,59\t357\nOutcome 4\t4\t0,006\t3,79\t138\nOutcome 5\t1\t0,146\t5,63\t179\nOutcome 6\t2\t0,908\t1,70\t40",
+"errors": [
+0,
+0,
+0,
+0,
+1,
+1
+]
+},
+{
+"id": "T021",
+"format": "tab",
+"kind": "z",
+"text": "Table 21. Results\nOutcome\tz\tp\nOutcome 1\t2.19\t0.029\nOutcome 2\t-1.92\t0.441\nOutcome 3\t-0.37\t0.711\nOutcome 4\t0.57\t0.569",
+"errors": [
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T022",
+"format": "pipe",
+"kind": "r",
+"text": "Table 22. Results\n\n| Outcome | r | df | p |\n|---|---|---|---|\n| Outcome 1 | -0.11 | 181 | .138 |\n| Outcome 2 | -0.25 | 78 | .025 |\n| Outcome 3 | -0.14 | 292 | .016 |\n| Outcome 4 | -0.11 | 241 | .389 |\n| Outcome 5 | 0.23 | 138 | .946 |\n| Outcome 6 | 0.17 | 97 | .093 |",
+"errors": [
+0,
+0,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T023",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & r & df \\\\\n\\midrule\nOutcome 1 & 0.271 & -0.08 & 189 \\\\\n\\midrule\nOutcome 2 & 0.004 & 0.58 & 21 \\\\\n\\midrule\nOutcome 3 & 0.689 & 0.03 & 178 \\\\\n\\midrule\nOutcome 4 & 0.044 & 0.02 & 216 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T024",
+"format": "comma",
+"kind": "t",
+"text": "Table 24. Results\nOutcome\tt\tdf\tp\nOutcome 1\t-0,02\t299\t0,007\nOutcome 2\t-1,35\t139\t0,179",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T025",
+"format": "tab",
+"kind": "F",
+"text": "Table 25. Results\nOutcome\tF\tdf2\tp\tdf1\nOutcome 1\t0.41\t91\t.524\t1\nOutcome 2\t8.51\t96\t.004\t1\nOutcome 3\t5.49\t202\t.005\t2",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T026",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 26. Results\n\n| Outcome | p | χ² | df |\n|---|---|---|---|\n| Outcome 1 | 0.010 | 11.31 | 3 |\n| Outcome 2 | 0.300 | 4.52 | 3 |\n| Outcome 3 | 0.004 | 11.16 | 2 |\n| Outcome 4 | 0.024 | 14.52 | 6 |\n| Outcome 5 | 0.382 | 3.06 | 3 |",
+"errors": [
+0,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T027",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & t \\\\\n\\midrule\nOutcome 1 & 0.072 & 190 & 1.81 \\\\\n\\midrule\nOutcome 2 & 0.057 & 255 & -1.91 \\\\\n\\midrule\nOutcome 3 & 0.152 & 141 & -2.33 \\\\\n\\midrule\nOutcome 4 & 0.968 & 248 & -2.90 \\\\\n\\midrule\nOutcome 5 & 0.584 & 116 & 2.94 \\\\\n\\midrule\nOutcome 6 & 0.569 & 260 & 0.57 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+1,
+1,
+1,
+0
+]
+},
+{
+"id": "T028",
+"format": "comma",
+"kind": "F",
+"text": "Table 28. Results\nOutcome\tdf2\tp\tF\tdf1\nOutcome 1\t162\t,004\t5,62\t2\nOutcome 2\t280\t,372\t1,08\t5\nOutcome 3\t200\t,209\t1,59\t1",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T029",
+"format": "tab",
+"kind": "t",
+"text": "Table 29. Results\nOutcome\tt\tp\tdf\nOutcome 1\t1.59\t0.775\t120\nOutcome 2\t-2.82\t0.005\t205\nOutcome 3\t-1.06\t0.291\t121\nOutcome 4\t-0.36\t0.719\t126",
+"errors": [
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T030",
+"format": "pipe",
+"kind": "F",
+"text": "Table 30. Results\n\n| Outcome | df1 | p | F | df2 |\n|---|---|---|---|---|\n| Outcome 1 | 5 | 0.002 | 3.89 | 184 |\n| Outcome 2 | 2 | 0.006 | 5.13 | 372 |\n| Outcome 3 | 5 | 0.479 | 1.75 | 57 |\n| Outcome 4 | 3 | 0.050 | 2.64 | 220 |",
+"errors": [
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T031",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & r \\\\\n\\midrule\nOutcome 1 & 127 & .431 & 0.07 \\\\\n\\midrule\nOutcome 2 & 200 & .119 & -0.11 \\\\\n\\midrule\nOutcome 3 & 271 & .188 & 0.08 \\\\\n\\midrule\nOutcome 4 & 214 & .012 & -0.17 \\\\\n\\midrule\nOutcome 5 & 157 & .044 & -0.16 \\\\\n\\midrule\nOutcome 6 & 74 & .881 & -0.21 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T032",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 32. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t11,90\t0,064\t6\nOutcome 2\t17,77\t0,003\t5\nOutcome 3\t15,40\t0,004\t4",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T033",
+"format": "tab",
+"kind": "r",
+"text": "Table 33. Results\nOutcome\tr\tdf\tp\nOutcome 1\t-0.43\t15\t0.085\nOutcome 2\t0.18\t242\t0.005\nOutcome 3\t0.05\t287\t0.397\nOutcome 4\t-0.58\t9\t0.805\nOutcome 5\t0.11\t68\t0.096\nOutcome 6\t-0.24\t31\t0.179",
+"errors": [
+0,
+0,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T034",
+"format": "pipe",
+"kind": "r",
+"text": "Table 34. Results\n\n| Outcome | p | r | df |\n|---|---|---|---|\n| Outcome 1 | .815 | 0.40 | 13 |\n| Outcome 2 | .823 | 0.11 | 117 |\n| Outcome 3 | .969 | 0.14 | 213 |",
+"errors": [
+1,
+1,
+1
+]
+},
+{
+"id": "T035",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & $\\chi^2$ & p & df \\\\\n\\midrule\nOutcome 1 & 5.12 & 0.871 & 3 \\\\\n\\midrule\nOutcome 2 & 1.52 & 0.218 & 1 \\\\\n\\midrule\nOutcome 3 & 4.11 & 0.128 & 2 \\\\\n\\midrule\nOutcome 4 & 4.97 & 0.868 & 3 \\\\\n\\midrule\nOutcome 5 & 6.07 & 0.048 & 2 \\\\\n\\midrule\nOutcome 6 & 1.46 & 0.482 & 2 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T036",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 36. Results\nOutcome\tdf\tp\tχ²\nOutcome 1\t3\t0,122\t5,80\nOutcome 2\t4\t0,158\t6,61\nOutcome 3\t3\t0,003\t14,08\nOutcome 4\t4\t0,219\t5,75\nOutcome 5\t4\t0,004\t15,52",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T037",
+"format": "tab",
+"kind": "r",
+"text": "Table 37. Results\nOutcome\tr\tp\tdf\nOutcome 1\t0.18\t.045\t122\nOutcome 2\t-0.47\t.003\t37\nOutcome 3\t0.20\t.007\t178",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T038",
+"format": "pipe",
+"kind": "r",
+"text": "Table 38. Results\n\n| Outcome | r | df | p |\n|---|---|---|---|\n| Outcome 1 | -0.06 | 155 | 0.038 |\n| Outcome 2 | 0.41 | 24 | 0.038 |\n| Outcome 3 | -0.27 | 32 | 0.517 |",
+"errors": [
+1,
+0,
+1
+]
+},
+{
+"id": "T039",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & $\\chi^2$ & df & p \\\\\n\\midrule\nOutcome 1 & 10.42 & 6 & 0.606 \\\\\n\\midrule\nOutcome 2 & 12.33 & 2 & 0.115 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T040",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 40. Results\nOutcome\tp\tdf\tχ²\nOutcome 1\t,018\t6\t15,34\nOutcome 2\t,903\t4\t8,88\nOutcome 3\t,020\t4\t11,63\nOutcome 4\t,518\t4\t7,54\nOutcome 5\t,005\t1\t7,94",
+"errors": [
+0,
+1,
+0,
+1,
+0
+]
+},
+{
+"id": "T041",
+"format": "tab",
+"kind": "F",
+"text": "Table 41. Results\nOutcome\tF\tdf2\tdf1\tp\nOutcome 1\t1.81\t283\t1\t0.180\nOutcome 2\t0.90\t355\t3\t0.441\nOutcome 3\t0.33\t326\t6\t0.921\nOutcome 4\t1.27\t121\t2\t0.871\nOutcome 5\t2.46\t27\t5\t0.874\nOutcome 6\t7.91\t216\t1\t0.005",
+"errors": [
+0,
+0,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T042",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 42. Results\n\n| Outcome | p | df | χ² |\n|---|---|---|---|\n| Outcome 1 | 0.365 | 2 | 5.53 |\n| Outcome 2 | 0.009 | 5 | 15.23 |\n| Outcome 3 | 0.005 | 5 | 16.93 |\n| Outcome 4 | 0.536 | 3 | 8.05 |\n| Outcome 5 | 0.007 | 1 | 7.33 |",
+"errors": [
+1,
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T043",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & F & df1 & df2 \\\\\n\\midrule\nOutcome 1 & .494 & 0.85 & 4 & 305 \\\\\n\\midrule\nOutcome 2 & .004 & 5.63 & 2 & 373 \\\\\n\\midrule\nOutcome 3 & .021 & 6.22 & 1 & 21 \\\\\n\\midrule\nOutcome 4 & .008 & 3.98 & 4 & 41 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T044",
+"format": "comma",
+"kind": "r",
+"text": "Table 44. Results\nOutcome\tp\tdf\tr\nOutcome 1\t0,018\t138\t0,20\nOutcome 2\t0,510\t167\t-0,15",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T045",
+"format": "tab",
+"kind": "F",
+"text": "Table 45. Results\nOutcome\tp\tdf1\tdf2\tF\nOutcome 1\t0.020\t3\t219\t3.33\nOutcome 2\t0.473\t6\t323\t0.93\nOutcome 3\t0.004\t2\t40\t6.24",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T046",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 46. Results\n\n| Outcome | p | df | χ² |\n|---|---|---|---|\n| Outcome 1 | .122 | 4 | 7.27 |\n| Outcome 2 | .019 | 3 | 9.99 |\n| Outcome 3 | .005 | 3 | 12.76 |\n| Outcome 4 | .206 | 3 | 4.57 |\n| Outcome 5 | .839 | 3 | 14.08 |",
+"errors": [
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T047",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & t & df & p \\\\\n\\midrule\nOutcome 1 & 0.52 & 61 & 0.099 \\\\\n\\midrule\nOutcome 2 & -2.90 & 241 & 0.758 \\\\\n\\midrule\nOutcome 3 & 1.59 & 114 & 0.690 \\\\\n\\midrule\nOutcome 4 & 1.50 & 136 & 0.136 \\\\\n\\midrule\nOutcome 5 & -1.67 & 132 & 0.531 \\\\\n\\midrule\nOutcome 6 & 1.67 & 150 & 0.722 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+1,
+1,
+0,
+1,
+1
+]
+},
+{
+"id": "T048",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 48. Results\nOutcome\tdf\tχ²\tp\nOutcome 1\t4\t8,67\t0,580\nOutcome 2\t5\t4,66\t0,290\nOutcome 3\t3\t7,99\t0,423",
+"errors": [
+1,
+1,
+1
+]
+},
+{
+"id": "T049",
+"format": "tab",
+"kind": "t",
+"text": "Table 49. Results\nOutcome\tp\tdf\tt\nOutcome 1\t.491\t117\t2.49\nOutcome 2\t.105\t218\t-1.63\nOutcome 3\t.595\t117\t1.86",
+"errors": [
+1,
+0,
+1
+]
+},
+{
+"id": "T050",
+"format": "pipe",
+"kind": "r",
+"text": "Table 50. Results\n\n| Outcome | df | p | r |\n|---|---|---|---|\n| Outcome 1 | 10 | 0.781 | 0.09 |\n| Outcome 2 | 164 | 0.690 | 0.12 |\n| Outcome 3 | 141 | 0.095 | 0.14 |\n| Outcome 4 | 61 | 0.692 | 0.30 |\n| Outcome 5 | 238 | 0.537 | -0.04 |\n| Outcome 6 | 20 | 0.658 | -0.10 |",
+"errors": [
+0,
+1,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T051",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & $\\chi^2$ & p \\\\\n\\midrule\nOutcome 1 & 3 & 7.70 & 0.053 \\\\\n\\midrule\nOutcome 2 & 5 & 6.04 & 0.302 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T052",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 52. Results\nOutcome\tp\tdf\tχ²\nOutcome 1\t,923\t3\t0,48\nOutcome 2\t,051\t6\t12,56\nOutcome 3\t,402\t4\t8,24\nOutcome 4\t,445\t6\t16,92",
+"errors": [
+0,
+0,
+1,
+1
+]
+},
+{
+"id": "T053",
+"format": "tab",
+"kind": "t",
+"text": "Table 53. Results\nOutcome\tt\tp\tdf\nOutcome 1\t-2.14\t0.065\t8\nOutcome 2\t-1.67\t0.097\t176",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T054",
+"format": "pipe",
+"kind": "t",
+"text": "Table 54. Results\n\n| Outcome | t | df | p |\n|---|---|---|---|\n| Outcome 1 | -3.05 | 79 | 0.003 |\n| Outcome 2 | 1.87 | 31 | 0.443 |\n| Outcome 3 | 3.07 | 145 | 0.003 |",
+"errors": [
+0,
+1,
+0
+]
+},
+{
+"id": "T055",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & r & p \\\\\n\\midrule\nOutcome 1 & 186 & -0.08 & .275 \\\\\n\\midrule\nOutcome 2 & 211 & -0.17 & .013 \\\\\n\\midrule\nOutcome 3 & 75 & -0.34 & .002 \\\\\n\\midrule\nOutcome 4 & 90 & 0.21 & .045 \\\\\n\\midrule\nOutcome 5 & 163 & 0.02 & .799 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T056",
+"format": "comma",
+"kind": "t",
+"text": "Table 56. Results\nOutcome\tp\tt\tdf\nOutcome 1\t0,897\t0,13\t90\nOutcome 2\t0,897\t-0,13\t204",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T057",
+"format": "tab",
+"kind": "F",
+"text": "Table 57. Results\nOutcome\tF\tdf2\tdf1\tp\nOutcome 1\t4.62\t278\t3\t0.004\nOutcome 2\t4.79\t172\t1\t0.597\nOutcome 3\t1.94\t304\t4\t0.277\nOutcome 4\t7.20\t376\t1\t0.918",
+"errors": [
+0,
+1,
+1,
+1
+]
+},
+{
+"id": "T058",
+"format": "pipe",
+"kind": "r",
+"text": "Table 58. Results\n\n| Outcome | p | df | r |\n|---|---|---|---|\n| Outcome 1 | .935 | 17 | 0.02 |\n| Outcome 2 | .476 | 88 | -0.30 |",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T059",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & t \\\\\n\\midrule\nOutcome 1 & 97 & 0.255 & 2.02 \\\\\n\\midrule\nOutcome 2 & 9 & 0.876 & 0.16 \\\\\n\\midrule\nOutcome 3 & 18 & 0.012 & 2.78 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0
+]
+},
+{
+"id": "T060",
+"format": "comma",
+"kind": "t",
+"text": "Table 60. Results\nOutcome\tp\tdf\tt\nOutcome 1\t0,576\t267\t-0,56\nOutcome 2\t0,952\t78\t-0,06\nOutcome 3\t0,597\t262\t1,13\nOutcome 4\t0,323\t209\t-0,99\nOutcome 5\t0,007\t209\t-2,71",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T061",
+"format": "tab",
+"kind": "t",
+"text": "Table 61. Results\nOutcome\tdf\tp\tt\nOutcome 1\t25\t.908\t1.27\nOutcome 2\t191\t.803\t-0.25\nOutcome 3\t251\t.003\t3.03",
+"errors": [
+1,
+0,
+0
+]
+},
+{
+"id": "T062",
+"format": "pipe",
+"kind": "z",
+"text": "Table 62. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | -1.91 | 0.459 |\n| Outcome 2 | 3.02 | 0.531 |\n| Outcome 3 | -2.62 | 0.443 |\n| Outcome 4 | 1.32 | 0.187 |\n| Outcome 5 | -0.48 | 0.066 |",
+"errors": [
+1,
+1,
+1,
+0,
+1
+]
+},
+{
+"id": "T063",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & r \\\\\n\\midrule\nOutcome 1 & 58 & 0.078 & 0.38 \\\\\n\\midrule\nOutcome 2 & 63 & 0.233 & -0.15 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T064",
+"format": "comma",
+"kind": "r",
+"text": "Table 64. Results\nOutcome\tdf\tp\tr\nOutcome 1\t164\t,898\t-0,01\nOutcome 2\t71\t,838\t-0,23\nOutcome 3\t161\t,008\t0,02\nOutcome 4\t285\t,237\t-0,07",
+"errors": [
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T065",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 65. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t9.13\t0.166\t6\nOutcome 2\t14.06\t0.029\t6\nOutcome 3\t1.54\t0.215\t1\nOutcome 4\t1.67\t0.276\t2\nOutcome 5\t9.04\t0.171\t6\nOutcome 6\t4.01\t0.405\t4",
+"errors": [
+0,
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T066",
+"format": "pipe",
+"kind": "r",
+"text": "Table 66. Results\n\n| Outcome | p | df | r |\n|---|---|---|---|\n| Outcome 1 | 0.775 | 75 | 0.07 |\n| Outcome 2 | 0.049 | 267 | -0.12 |\n| Outcome 3 | 0.030 | 130 | -0.10 |\n| Outcome 4 | 0.776 | 22 | -0.15 |\n| Outcome 5 | 0.940 | 58 | -0.01 |",
+"errors": [
+1,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T067",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df2 & df1 & p & F \\\\\n\\midrule\nOutcome 1 & 111 & 4 & .004 & 4.12 \\\\\n\\midrule\nOutcome 2 & 219 & 1 & .493 & 1.61 \\\\\n\\midrule\nOutcome 3 & 88 & 1 & .012 & 6.61 \\\\\n\\midrule\nOutcome 4 & 303 & 5 & .856 & 0.39 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T068",
+"format": "comma",
+"kind": "t",
+"text": "Table 68. Results\nOutcome\tp\tdf\tt\nOutcome 1\t0,073\t242\t1,80\nOutcome 2\t0,260\t182\t-1,13\nOutcome 3\t0,504\t213\t0,67",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T069",
+"format": "tab",
+"kind": "z",
+"text": "Table 69. Results\nOutcome\tz\tp\nOutcome 1\t1.61\t0.140\nOutcome 2\t-1.45\t0.147\nOutcome 3\t0.61\t0.542\nOutcome 4\t-0.78\t0.435",
+"errors": [
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T070",
+"format": "pipe",
+"kind": "z",
+"text": "Table 70. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | 1.30 | .642 |\n| Outcome 2 | 0.30 | .474 |\n| Outcome 3 | -0.37 | .711 |\n| Outcome 4 | -2.72 | .007 |\n| Outcome 5 | 3.04 | .002 |",
+"errors": [
+1,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T071",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & t & df \\\\\n\\midrule\nOutcome 1 & 0.030 & -2.22 & 73 \\\\\n\\midrule\nOutcome 2 & 0.801 & -0.61 & 183 \\\\\n\\midrule\nOutcome 3 & 0.291 & -1.06 & 125 \\\\\n\\midrule\nOutcome 4 & 0.232 & 1.20 & 121 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T072",
+"format": "comma",
+"kind": "r",
+"text": "Table 72. Results\nOutcome\tr\tdf\tp\nOutcome 1\t-0,06\t11\t0,581\nOutcome 2\t-0,37\t43\t0,012\nOutcome 3\t-0,14\t108\t0,630\nOutcome 4\t-0,18\t188\t0,013\nOutcome 5\t-0,29\t36\t0,077",
+"errors": [
+1,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T073",
+"format": "tab",
+"kind": "r",
+"text": "Table 73. Results\nOutcome\tdf\tr\tp\nOutcome 1\t9\t0.16\t.638\nOutcome 2\t247\t0.12\t.059",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T074",
+"format": "pipe",
+"kind": "z",
+"text": "Table 74. Results\n\n| Outcome | p | z |\n|---|---|---|\n| Outcome 1 | 0.010 | 1.17 |\n| Outcome 2 | 0.013 | 2.49 |\n| Outcome 3 | 0.007 | 2.68 |\n| Outcome 4 | 0.635 | -2.23 |\n| Outcome 5 | 0.171 | -1.37 |",
+"errors": [
+1,
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T075",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & t & df & p \\\\\n\\midrule\nOutcome 1 & -0.93 & 40 & 0.083 \\\\\n\\midrule\nOutcome 2 & 3.09 & 159 & 0.002 \\\\\n\\midrule\nOutcome 3 & -1.52 & 111 & 0.131 \\\\\n\\midrule\nOutcome 4 & 3.15 & 30 & 0.004 \\\\\n\\midrule\nOutcome 5 & -0.12 & 144 & 0.905 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T076",
+"format": "comma",
+"kind": "r",
+"text": "Table 76. Results\nOutcome\tr\tdf\tp\nOutcome 1\t0,13\t160\t,855\nOutcome 2\t-0,17\t226\t,010\nOutcome 3\t-0,17\t217\t,012\nOutcome 4\t0,13\t175\t,085\nOutcome 5\t0,15\t94\t,145\nOutcome 6\t-0,15\t130\t,741",
+"errors": [
+1,
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T077",
+"format": "tab",
+"kind": "r",
+"text": "Table 77. Results\nOutcome\tdf\tp\tr\nOutcome 1\t200\t0.089\t0.12\nOutcome 2\t83\t0.162\t0.01\nOutcome 3\t245\t0.028\t-0.14\nOutcome 4\t196\t0.889\t0.01",
+"errors": [
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T078",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 78. Results\n\n| Outcome | df | p | χ² |\n|---|---|---|---|\n| Outcome 1 | 2 | 0.354 | 10.73 |\n| Outcome 2 | 3 | 0.006 | 12.34 |",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T079",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & $\\chi^2$ \\\\\n\\midrule\nOutcome 1 & .007 & 3 & 12.17 \\\\\n\\midrule\nOutcome 2 & .145 & 5 & 8.22 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T080",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 80. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t0,86\t0,779\t2\nOutcome 2\t6,01\t0,305\t5\nOutcome 3\t12,07\t0,319\t6\nOutcome 4\t4,48\t0,214\t3",
+"errors": [
+1,
+0,
+1,
+0
+]
+},
+{
+"id": "T081",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 81. Results\nOutcome\tdf\tχ²\tp\nOutcome 1\t3\t10.12\t0.018\nOutcome 2\t2\t5.16\t0.076",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T082",
+"format": "pipe",
+"kind": "t",
+"text": "Table 82. Results\n\n| Outcome | df | p | t |\n|---|---|---|---|\n| Outcome 1 | 20 | .012 | 2.76 |\n| Outcome 2 | 64 | .468 | -0.73 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T083",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & t & p \\\\\n\\midrule\nOutcome 1 & 205 & -3.05 & 0.154 \\\\\n\\midrule\nOutcome 2 & 48 & -2.51 & 0.015 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T084",
+"format": "comma",
+"kind": "F",
+"text": "Table 84. Results\nOutcome\tdf2\tF\tp\tdf1\nOutcome 1\t317\t0,42\t0,794\t4\nOutcome 2\t339\t5,61\t0,004\t2\nOutcome 3\t181\t1,99\t0,117\t3",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T085",
+"format": "tab",
+"kind": "r",
+"text": "Table 85. Results\nOutcome\tdf\tp\tr\nOutcome 1\t24\t.258\t0.23\nOutcome 2\t107\t.214\t0.12\nOutcome 3\t65\t.074\t0.22\nOutcome 4\t41\t.043\t0.31\nOutcome 5\t162\t.069\t0.07",
+"errors": [
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T086",
+"format": "pipe",
+"kind": "z",
+"text": "Table 86. Results\n\n| Outcome | p | z |\n|---|---|---|\n| Outcome 1 | 0.968 | 0.04 |\n| Outcome 2 | 0.070 | -1.81 |\n| Outcome 3 | 0.218 | 2.17 |\n| Outcome 4 | 0.556 | 2.66 |\n| Outcome 5 | 0.007 | -2.71 |",
+"errors": [
+0,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T087",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df2 & p & df1 & F \\\\\n\\midrule\nOutcome 1 & 54 & 0.193 & 6 & 1.51 \\\\\n\\midrule\nOutcome 2 & 50 & 0.060 & 6 & 2.18 \\\\\n\\midrule\nOutcome 3 & 238 & 0.027 & 2 & 0.80 \\\\\n\\midrule\nOutcome 4 & 344 & 0.291 & 2 & 1.24 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T088",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 88. Results\nOutcome\tp\tdf\tχ²\nOutcome 1\t,906\t6\t16,73\nOutcome 2\t,550\t3\t2,11\nOutcome 3\t,495\t6\t5,39\nOutcome 4\t,003\t3\t13,78\nOutcome 5\t,074\t2\t5,20\nOutcome 6\t,211\t4\t5,84",
+"errors": [
+1,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T089",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 89. Results\nOutcome\tdf\tχ²\tp\nOutcome 1\t3\t14.33\t0.922\nOutcome 2\t2\t9.11\t0.076",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T090",
+"format": "pipe",
+"kind": "F",
+"text": "Table 90. Results\n\n| Outcome | df1 | p | df2 | F |\n|---|---|---|---|---|\n| Outcome 1 | 3 | 0.326 | 179 | 1.16 |\n| Outcome 2 | 1 | 0.032 | 235 | 4.66 |\n| Outcome 3 | 2 | 0.300 | 202 | 1.21 |\n| Outcome 4 | 5 | 0.105 | 41 | 1.96 |\n| Outcome 5 | 2 | 0.299 | 39 | 0.83 |\n| Outcome 6 | 1 | 0.006 | 310 | 7.54 |",
+"errors": [
+0,
+0,
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T091",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & F & df1 & p & df2 \\\\\n\\midrule\nOutcome 1 & 3.40 & 5 & .630 & 350 \\\\\n\\midrule\nOutcome 2 & 2.34 & 2 & .451 & 133 \\\\\n\\midrule\nOutcome 3 & 5.00 & 2 & .008 & 166 \\\\\n\\midrule\nOutcome 4 & 4.04 & 2 & .623 & 133 \\\\\n\\midrule\nOutcome 5 & 1.60 & 5 & .894 & 342 \\\\\n\\midrule\nOutcome 6 & 6.39 & 2 & .003 & 61 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+1,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T092",
+"format": "comma",
+"kind": "r",
+"text": "Table 92. Results\nOutcome\tdf\tr\tp\nOutcome 1\t100\t0,15\t0,132\nOutcome 2\t60\t-0,36\t0,004\nOutcome 3\t210\t0,04\t0,562\nOutcome 4\t31\t0,43\t0,348\nOutcome 5\t215\t0,03\t0,660\nOutcome 6\t140\t0,12\t0,470",
+"errors": [
+0,
+0,
+0,
+1,
+0,
+1
+]
+},
+{
+"id": "T093",
+"format": "tab",
+"kind": "z",
+"text": "Table 93. Results\nOutcome\tz\tp\nOutcome 1\t-1.15\t0.976\nOutcome 2\t1.88\t0.060\nOutcome 3\t-2.11\t0.035",
+"errors": [
+1,
+0,
+0
+]
+},
+{
+"id": "T094",
+"format": "pipe",
+"kind": "z",
+"text": "Table 94. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | -1.74 | .695 |\n| Outcome 2 | -0.31 | .132 |\n| Outcome 3 | -0.40 | .689 |\n| Outcome 4 | 0.34 | .734 |",
+"errors": [
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T095",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & z & p \\\\\n\\midrule\nOutcome 1 & -2.80 & 0.005 \\\\\n\\midrule\nOutcome 2 & 0.24 & 0.810 \\\\\n\\midrule\nOutcome 3 & 0.70 & 0.484 \\\\\n\\midrule\nOutcome 4 & -0.65 & 0.516 \\\\\n\\midrule\nOutcome 5 & 0.85 & 0.395 \\\\\n\\midrule\nOutcome 6 & 1.47 & 0.789 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T096",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 96. Results\nOutcome\tdf\tp\tχ²\nOutcome 1\t1\t0,042\t4,13\nOutcome 2\t1\t0,063\t3,46\nOutcome 3\t6\t0,041\t13,10\nOutcome 4\t5\t0,112\t16,02\nOutcome 5\t5\t0,004\t17,44\nOutcome 6\t5\t0,984\t9,38",
+"errors": [
+0,
+0,
+0,
+1,
+0,
+1
+]
+},
+{
+"id": "T097",
+"format": "tab",
+"kind": "r",
+"text": "Table 97. Results\nOutcome\tp\tr\tdf\nOutcome 1\t.319\t-0.08\t155\nOutcome 2\t.045\t-0.12\t277",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T098",
+"format": "pipe",
+"kind": "t",
+"text": "Table 98. Results\n\n| Outcome | p | t | df |\n|---|---|---|---|\n| Outcome 1 | 0.029 | 2.55 | 10 |\n| Outcome 2 | 0.935 | -1.13 | 11 |\n| Outcome 3 | 0.005 | -2.89 | 80 |",
+"errors": [
+0,
+1,
+0
+]
+},
+{
+"id": "T099",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & t \\\\\n\\midrule\nOutcome 1 & 49 & 0.116 & 1.60 \\\\\n\\midrule\nOutcome 2 & 140 & 0.017 & -2.41 \\\\\n\\midrule\nOutcome 3 & 293 & 0.656 & 0.14 \\\\\n\\midrule\nOutcome 4 & 213 & 0.834 & 0.21 \\\\\n\\midrule\nOutcome 5 & 189 & 0.038 & 2.09 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T100",
+"format": "comma",
+"kind": "t",
+"text": "Table 100. Results\nOutcome\tp\tdf\tt\nOutcome 1\t,003\t200\t-2,99\nOutcome 2\t,142\t102\t-1,48\nOutcome 3\t,074\t136\t1,80\nOutcome 4\t,144\t62\t-1,48\nOutcome 5\t,004\t116\t2,91\nOutcome 6\t,047\t95\t-2,01",
+"errors": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T101",
+"format": "tab",
+"kind": "r",
+"text": "Table 101. Results\nOutcome\tp\tr\tdf\nOutcome 1\t0.975\t0.11\t213\nOutcome 2\t0.054\t0.28\t46\nOutcome 3\t0.203\t0.09\t50",
+"errors": [
+1,
+0,
+1
+]
+},
+{
+"id": "T102",
+"format": "pipe",
+"kind": "F",
+"text": "Table 102. Results\n\n| Outcome | F | df2 | df1 | p |\n|---|---|---|---|---|\n| Outcome 1 | 0.50 | 174 | 2 | 0.825 |\n| Outcome 2 | 2.95 | 299 | 1 | 0.716 |\n| Outcome 3 | 4.21 | 375 | 1 | 0.041 |\n| Outcome 4 | 1.75 | 156 | 6 | 0.113 |\n| Outcome 5 | 0.91 | 77 | 3 | 0.440 |",
+"errors": [
+1,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T103",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & z \\\\\n\\midrule\nOutcome 1 & .014 & 2.47 \\\\\n\\midrule\nOutcome 2 & .289 & -1.06 \\\\\n\\midrule\nOutcome 3 & .051 & -1.95 \\\\\n\\midrule\nOutcome 4 & .242 & -1.17 \\\\\n\\midrule\nOutcome 5 & .105 & -1.62 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T104",
+"format": "comma",
+"kind": "r",
+"text": "Table 104. Results\nOutcome\tp\tdf\tr\nOutcome 1\t0,819\t15\t-0,06\nOutcome 2\t0,009\t91\t-0,27\nOutcome 3\t0,038\t217\t0,14",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T105",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 105. Results\nOutcome\tdf\tχ²\tp\nOutcome 1\t1\t2.03\t0.924\nOutcome 2\t5\t12.53\t0.028\nOutcome 3\t1\t3.33\t0.068\nOutcome 4\t2\t0.92\t0.631\nOutcome 5\t3\t0.79\t0.852\nOutcome 6\t6\t6.18\t0.403",
+"errors": [
+1,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T106",
+"format": "pipe",
+"kind": "F",
+"text": "Table 106. Results\n\n| Outcome | F | df2 | p | df1 |\n|---|---|---|---|---|\n| Outcome 1 | 2.53 | 70 | .028 | 6 |\n| Outcome 2 | 4.88 | 326 | .002 | 3 |\n| Outcome 3 | 4.07 | 155 | .019 | 2 |\n| Outcome 4 | 2.15 | 239 | .487 | 3 |",
+"errors": [
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T107",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & F & df2 & df1 & p \\\\\n\\midrule\nOutcome 1 & 2.79 & 170 & 3 & 0.262 \\\\\n\\midrule\nOutcome 2 & 2.99 & 334 & 3 & 0.031 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T108",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 108. Results\nOutcome\tχ²\tdf\tp\nOutcome 1\t10,07\t4\t0,524\nOutcome 2\t7,86\t3\t0,697\nOutcome 3\t7,62\t4\t0,283\nOutcome 4\t3,36\t4\t0,499\nOutcome 5\t1,57\t2\t0,456",
+"errors": [
+1,
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T109",
+"format": "tab",
+"kind": "t",
+"text": "Table 109. Results\nOutcome\tt\tp\tdf\nOutcome 1\t2.69\t.008\t261\nOutcome 2\t1.12\t.797\t84\nOutcome 3\t-0.80\t.425\t190\nOutcome 4\t-2.72\t.008\t92\nOutcome 5\t2.19\t.030\t228",
+"errors": [
+0,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T110",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 110. Results\n\n| Outcome | p | χ² | df |\n|---|---|---|---|\n| Outcome 1 | 0.229 | 4.32 | 3 |\n| Outcome 2 | 0.455 | 5.72 | 6 |\n| Outcome 3 | 0.786 | 3.18 | 6 |",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T111",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & r & df & p \\\\\n\\midrule\nOutcome 1 & -0.17 & 82 & 0.122 \\\\\n\\midrule\nOutcome 2 & 0.19 & 237 & 0.374 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T112",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 112. Results\nOutcome\tdf\tp\tχ²\nOutcome 1\t4\t,365\t15,48\nOutcome 2\t4\t,161\t11,27",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T113",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 113. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t6.33\t0.176\t4\nOutcome 2\t7.51\t0.006\t1\nOutcome 3\t17.71\t0.881\t6\nOutcome 4\t9.01\t0.109\t5\nOutcome 5\t11.91\t0.018\t4",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T114",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 114. Results\n\n| Outcome | p | df | χ² |\n|---|---|---|---|\n| Outcome 1 | 0.439 | 3 | 8.06 |\n| Outcome 2 | 0.089 | 1 | 2.89 |",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T115",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & t & p & df \\\\\n\\midrule\nOutcome 1 & 0.07 & .062 & 96 \\\\\n\\midrule\nOutcome 2 & -2.53 & .015 & 40 \\\\\n\\midrule\nOutcome 3 & -1.68 & .094 & 283 \\\\\n\\midrule\nOutcome 4 & -0.25 & .803 & 122 \\\\\n\\midrule\nOutcome 5 & 1.62 & .107 & 210 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T116",
+"format": "comma",
+"kind": "F",
+"text": "Table 116. Results\nOutcome\tF\tdf1\tp\tdf2\nOutcome 1\t3,05\t1\t0,082\t320\nOutcome 2\t3,78\t1\t0,061\t32",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T117",
+"format": "tab",
+"kind": "t",
+"text": "Table 117. Results\nOutcome\tp\tdf\tt\nOutcome 1\t0.143\t27\t-1.51\nOutcome 2\t0.041\t111\t-2.07\nOutcome 3\t0.004\t18\t-3.31\nOutcome 4\t0.072\t51\t-1.84\nOutcome 5\t0.012\t174\t-2.53",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T118",
+"format": "pipe",
+"kind": "t",
+"text": "Table 118. Results\n\n| Outcome | t | df | p |\n|---|---|---|---|\n| Outcome 1 | -0.44 | 281 | .660 |\n| Outcome 2 | 1.70 | 256 | .090 |\n| Outcome 3 | 2.91 | 116 | .004 |",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T119",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & $\\chi^2$ & df & p \\\\\n\\midrule\nOutcome 1 & 9.40 & 4 & 0.052 \\\\\n\\midrule\nOutcome 2 & 14.88 & 5 & 0.011 \\\\\n\\midrule\nOutcome 3 & 2.54 & 2 & 0.281 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T120",
+"format": "comma",
+"kind": "r",
+"text": "Table 120. Results\nOutcome\tdf\tr\tp\nOutcome 1\t21\t0,45\t0,031\nOutcome 2\t74\t-0,01\t0,932\nOutcome 3\t36\t0,38\t0,153",
+"errors": [
+0,
+0,
+1
+]
+},
+{
+"id": "T121",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 121. Results\nOutcome\tdf\tp\tχ²\nOutcome 1\t6\t.842\t7.04\nOutcome 2\t5\t.678\t12.71\nOutcome 3\t5\t.257\t6.54\nOutcome 4\t5\t.134\t8.43\nOutcome 5\t4\t.193\t6.96\nOutcome 6\t6\t.055\t17.21",
+"errors": [
+1,
+1,
+0,
+0,
+1,
+1
+]
+},
+{
+"id": "T122",
+"format": "pipe",
+"kind": "t",
+"text": "Table 122. Results\n\n| Outcome | p | t | df |\n|---|---|---|---|\n| Outcome 1 | 0.059 | -2.01 | 19 |\n| Outcome 2 | 0.003 | -2.98 | 227 |\n| Outcome 3 | 0.808 | -1.33 | 260 |\n| Outcome 4 | 0.369 | -0.90 | 170 |",
+"errors": [
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T123",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & t & df \\\\\n\\midrule\nOutcome 1 & 0.064 & 1.86 & 286 \\\\\n\\midrule\nOutcome 2 & 0.014 & -2.48 & 144 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T124",
+"format": "comma",
+"kind": "r",
+"text": "Table 124. Results\nOutcome\tdf\tp\tr\nOutcome 1\t198\t,399\t-0,06\nOutcome 2\t8\t,400\t-0,30\nOutcome 3\t142\t,120\t-0,13",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T125",
+"format": "tab",
+"kind": "t",
+"text": "Table 125. Results\nOutcome\tt\tdf\tp\nOutcome 1\t2.16\t264\t0.032\nOutcome 2\t1.77\t285\t0.078\nOutcome 3\t-1.99\t128\t0.663",
+"errors": [
+0,
+0,
+1
+]
+},
+{
+"id": "T126",
+"format": "pipe",
+"kind": "F",
+"text": "Table 126. Results\n\n| Outcome | F | p | df2 | df1 |\n|---|---|---|---|---|\n| Outcome 1 | 3.36 | 0.517 | 277 | 1 |\n| Outcome 2 | 1.63 | 0.142 | 157 | 6 |\n| Outcome 3 | 8.80 | 0.004 | 141 | 1 |\n| Outcome 4 | 2.58 | 0.098 | 22 | 2 |",
+"errors": [
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T127",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & r & df & p \\\\\n\\midrule\nOutcome 1 & 0.18 & 161 & .021 \\\\\n\\midrule\nOutcome 2 & -0.52 & 22 & .009 \\\\\n\\midrule\nOutcome 3 & 0.08 & 250 & .206 \\\\\n\\midrule\nOutcome 4 & 0.22 & 130 & .011 \\\\\n\\midrule\nOutcome 5 & 0.19 & 39 & .234 \\\\\n\\midrule\nOutcome 6 & 0.05 & 127 & .574 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T128",
+"format": "comma",
+"kind": "F",
+"text": "Table 128. Results\nOutcome\tF\tdf1\tdf2\tp\nOutcome 1\t2,66\t4\t283\t0,033\nOutcome 2\t1,46\t3\t291\t0,226\nOutcome 3\t2,66\t3\t344\t0,048",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T129",
+"format": "tab",
+"kind": "z",
+"text": "Table 129. Results\nOutcome\tz\tp\nOutcome 1\t2.81\t0.005\nOutcome 2\t-0.37\t0.711\nOutcome 3\t-0.13\t0.897",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T130",
+"format": "pipe",
+"kind": "r",
+"text": "Table 130. Results\n\n| Outcome | p | r | df |\n|---|---|---|---|\n| Outcome 1 | .007 | -0.50 | 26 |\n| Outcome 2 | .086 | -0.18 | 90 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T131",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & F & df2 & df1 \\\\\n\\midrule\nOutcome 1 & 0.031 & 4.72 & 224 & 1 \\\\\n\\midrule\nOutcome 2 & 0.607 & 3.58 & 136 & 1 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T132",
+"format": "comma",
+"kind": "t",
+"text": "Table 132. Results\nOutcome\tp\tt\tdf\nOutcome 1\t0,020\t-2,34\t251\nOutcome 2\t0,625\t-3,05\t258\nOutcome 3\t0,469\t-2,23\t180",
+"errors": [
+0,
+1,
+1
+]
+},
+{
+"id": "T133",
+"format": "tab",
+"kind": "r",
+"text": "Table 133. Results\nOutcome\tp\tr\tdf\nOutcome 1\t.449\t-0.12\t40\nOutcome 2\t.138\t-0.11\t181\nOutcome 3\t.591\t0.07\t20\nOutcome 4\t.030\t0.26\t68\nOutcome 5\t.088\t-0.13\t171",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T134",
+"format": "pipe",
+"kind": "F",
+"text": "Table 134. Results\n\n| Outcome | p | F | df2 | df1 |\n|---|---|---|---|---|\n| Outcome 1 | 0.005 | 3.36 | 97 | 6 |\n| Outcome 2 | 0.078 | 3.13 | 299 | 1 |\n| Outcome 3 | 0.012 | 3.77 | 139 | 3 |\n| Outcome 4 | 0.643 | 2.26 | 288 | 6 |",
+"errors": [
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T135",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & r & df & p \\\\\n\\midrule\nOutcome 1 & 0.18 & 134 & 0.863 \\\\\n\\midrule\nOutcome 2 & 0.21 & 49 & 0.629 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T136",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 136. Results\nOutcome\tdf\tχ²\tp\nOutcome 1\t4\t5,61\t,230\nOutcome 2\t2\t4,70\t,095\nOutcome 3\t3\t4,22\t,239\nOutcome 4\t3\t1,27\t,736\nOutcome 5\t2\t4,49\t,106\nOutcome 6\t6\t12,60\t,050",
+"errors": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T137",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 137. Results\nOutcome\tp\tdf\tχ²\nOutcome 1\t0.656\t5\t9.97\nOutcome 2\t0.546\t3\t2.13\nOutcome 3\t0.002\t2\t12.20",
+"errors": [
+1,
+0,
+0
+]
+},
+{
+"id": "T138",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 138. Results\n\n| Outcome | χ² | df | p |\n|---|---|---|---|\n| Outcome 1 | 4.36 | 2 | 0.113 |\n| Outcome 2 | 14.34 | 4 | 0.006 |\n| Outcome 3 | 9.48 | 1 | 0.641 |",
+"errors": [
+0,
+0,
+1
+]
+},
+{
+"id": "T139",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & t \\\\\n\\midrule\nOutcome 1 & .193 & 18 & 2.44 \\\\\n\\midrule\nOutcome 2 & .310 & 282 & -2.89 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T140",
+"format": "comma",
+"kind": "F",
+"text": "Table 140. Results\nOutcome\tF\tp\tdf2\tdf1\nOutcome 1\t4,52\t0,034\t345\t1\nOutcome 2\t2,76\t0,280\t171\t5\nOutcome 3\t1,80\t0,113\t255\t5",
+"errors": [
+0,
+1,
+0
+]
+},
+{
+"id": "T141",
+"format": "tab",
+"kind": "r",
+"text": "Table 141. Results\nOutcome\tp\tdf\tr\nOutcome 1\t0.684\t104\t0.04\nOutcome 2\t0.330\t148\t-0.08\nOutcome 3\t0.623\t177\t0.11\nOutcome 4\t0.835\t215\t0.15\nOutcome 5\t0.223\t148\t0.10\nOutcome 6\t0.134\t185\t-0.11",
+"errors": [
+0,
+0,
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T142",
+"format": "pipe",
+"kind": "t",
+"text": "Table 142. Results\n\n| Outcome | t | p | df |\n|---|---|---|---|\n| Outcome 1 | -0.65 | .516 | 225 |\n| Outcome 2 | -2.09 | .925 | 212 |",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T143",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & F & df2 & p & df1 \\\\\n\\midrule\nOutcome 1 & 6.89 & 348 & 0.009 & 1 \\\\\n\\midrule\nOutcome 2 & 4.53 & 283 & 0.217 & 3 \\\\\n\\midrule\nOutcome 3 & 4.59 & 191 & 0.011 & 2 \\\\\n\\midrule\nOutcome 4 & 0.23 & 54 & 0.545 & 4 \\\\\n\\midrule\nOutcome 5 & 1.45 & 216 & 0.208 & 5 \\\\\n\\midrule\nOutcome 6 & 2.18 & 230 & 0.057 & 5 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+1,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T144",
+"format": "comma",
+"kind": "F",
+"text": "Table 144. Results\nOutcome\tp\tdf1\tdf2\tF\nOutcome 1\t0,955\t2\t299\t4,98\nOutcome 2\t0,488\t3\t360\t2,85\nOutcome 3\t0,004\t5\t377\t3,49",
+"errors": [
+1,
+1,
+0
+]
+},
+{
+"id": "T145",
+"format": "tab",
+"kind": "t",
+"text": "Table 145. Results\nOutcome\tp\tt\tdf\nOutcome 1\t.495\t0.69\t30\nOutcome 2\t.329\t-2.97\t103\nOutcome 3\t.026\t2.54\t12\nOutcome 4\t.187\t1.33\t90\nOutcome 5\t.889\t0.14\t260\nOutcome 6\t.003\t-3.04\t113",
+"errors": [
+0,
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T146",
+"format": "pipe",
+"kind": "F",
+"text": "Table 146. Results\n\n| Outcome | p | F | df2 | df1 |\n|---|---|---|---|---|\n| Outcome 1 | 0.077 | 3.21 | 88 | 1 |\n| Outcome 2 | 0.352 | 2.92 | 292 | 6 |",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T147",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & t \\\\\n\\midrule\nOutcome 1 & 0.702 & 242 & 1.42 \\\\\n\\midrule\nOutcome 2 & 0.006 & 224 & 2.77 \\\\\n\\midrule\nOutcome 3 & 0.851 & 221 & 1.36 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+1
+]
+},
+{
+"id": "T148",
+"format": "comma",
+"kind": "z",
+"text": "Table 148. Results\nOutcome\tz\tp\nOutcome 1\t-1,62\t,105\nOutcome 2\t-0,28\t,779",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T149",
+"format": "tab",
+"kind": "r",
+"text": "Table 149. Results\nOutcome\tdf\tp\tr\nOutcome 1\t25\t0.004\t-0.54\nOutcome 2\t143\t0.008\t0.22\nOutcome 3\t108\t0.253\t-0.11",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T150",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 150. Results\n\n| Outcome | p | χ² | df |\n|---|---|---|---|\n| Outcome 1 | 0.206 | 8.46 | 6 |\n| Outcome 2 | 0.004 | 10.81 | 2 |\n| Outcome 3 | 0.752 | 12.38 | 6 |",
+"errors": [
+0,
+0,
+1
+]
+},
+{
+"id": "T151",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & z \\\\\n\\midrule\nOutcome 1 & .711 & 0.37 \\\\\n\\midrule\nOutcome 2 & .019 & -2.35 \\\\\n\\midrule\nOutcome 3 & .267 & 1.11 \\\\\n\\midrule\nOutcome 4 & .049 & -0.48 \\\\\n\\midrule\nOutcome 5 & .213 & -1.41 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+1,
+1
+]
+},
+{
+"id": "T152",
+"format": "comma",
+"kind": "F",
+"text": "Table 152. Results\nOutcome\tdf2\tF\tp\tdf1\nOutcome 1\t382\t7,91\t0,005\t1\nOutcome 2\t380\t7,13\t0,008\t1",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T153",
+"format": "tab",
+"kind": "t",
+"text": "Table 153. Results\nOutcome\tdf\tt\tp\nOutcome 1\t115\t-1.48\t0.142\nOutcome 2\t23\t-0.03\t0.976",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T154",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 154. Results\n\n| Outcome | df | χ² | p |\n|---|---|---|---|\n| Outcome 1 | 4 | 3.13 | .536 |\n| Outcome 2 | 5 | 0.98 | .009 |\n| Outcome 3 | 2 | 12.19 | .370 |\n| Outcome 4 | 6 | 15.50 | .017 |\n| Outcome 5 | 6 | 3.87 | .694 |",
+"errors": [
+0,
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T155",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df2 & F & df1 & p \\\\\n\\midrule\nOutcome 1 & 172 & 3.32 & 5 & 0.007 \\\\\n\\midrule\nOutcome 2 & 58 & 0.90 & 5 & 0.487 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T156",
+"format": "comma",
+"kind": "t",
+"text": "Table 156. Results\nOutcome\tp\tt\tdf\nOutcome 1\t0,073\t-1,80\t260\nOutcome 2\t0,308\t-0,82\t267\nOutcome 3\t0,184\t1,96\t176\nOutcome 4\t0,391\t0,86\t194",
+"errors": [
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T157",
+"format": "tab",
+"kind": "z",
+"text": "Table 157. Results\nOutcome\tp\tz\nOutcome 1\t.051\t-1.95\nOutcome 2\t.027\t-2.21\nOutcome 3\t.246\t1.16",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T158",
+"format": "pipe",
+"kind": "z",
+"text": "Table 158. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | 0.78 | 0.435 |\n| Outcome 2 | 2.31 | 0.723 |\n| Outcome 3 | -0.35 | 0.052 |\n| Outcome 4 | -2.86 | 0.004 |\n| Outcome 5 | 2.16 | 0.031 |",
+"errors": [
+0,
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T159",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & F & df2 & df1 \\\\\n\\midrule\nOutcome 1 & 0.824 & 1.16 & 338 & 4 \\\\\n\\midrule\nOutcome 2 & 0.004 & 8.34 & 282 & 1 \\\\\n\\midrule\nOutcome 3 & 0.007 & 5.07 & 194 & 2 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0
+]
+},
+{
+"id": "T160",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 160. Results\nOutcome\tdf\tp\tχ²\nOutcome 1\t3\t,127\t5,71\nOutcome 2\t5\t,153\t8,06\nOutcome 3\t1\t,003\t9,14\nOutcome 4\t3\t,168\t5,05\nOutcome 5\t1\t,102\t2,68",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T161",
+"format": "tab",
+"kind": "F",
+"text": "Table 161. Results\nOutcome\tdf2\tF\tdf1\tp\nOutcome 1\t315\t2.65\t6\t0.016\nOutcome 2\t28\t1.06\t1\t0.312\nOutcome 3\t316\t3.11\t5\t0.651\nOutcome 4\t381\t0.20\t6\t0.977\nOutcome 5\t190\t3.52\t1\t0.175\nOutcome 6\t371\t3.21\t4\t0.013",
+"errors": [
+0,
+0,
+1,
+0,
+1,
+0
+]
+},
+{
+"id": "T162",
+"format": "pipe",
+"kind": "z",
+"text": "Table 162. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | -1.00 | 0.317 |\n| Outcome 2 | -0.40 | 0.537 |\n| Outcome 3 | 2.98 | 0.186 |\n| Outcome 4 | -2.33 | 0.020 |\n| Outcome 5 | 2.90 | 0.004 |\n| Outcome 6 | 1.28 | 0.201 |",
+"errors": [
+0,
+1,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T163",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & z \\\\\n\\midrule\nOutcome 1 & .286 & 2.03 \\\\\n\\midrule\nOutcome 2 & .741 & 0.33 \\\\\n\\midrule\nOutcome 3 & .068 & 3.01 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+1
+]
+},
+{
+"id": "T164",
+"format": "comma",
+"kind": "t",
+"text": "Table 164. Results\nOutcome\tp\tdf\tt\nOutcome 1\t0,298\t135\t1,65\nOutcome 2\t0,210\t138\t1,26",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T165",
+"format": "tab",
+"kind": "r",
+"text": "Table 165. Results\nOutcome\tp\tr\tdf\nOutcome 1\t0.571\t0.05\t129\nOutcome 2\t0.003\t-0.24\t149\nOutcome 3\t0.963\t-0.14\t209\nOutcome 4\t0.063\t-0.21\t77\nOutcome 5\t0.121\t-0.30\t26",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T166",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 166. Results\n\n| Outcome | χ² | df | p |\n|---|---|---|---|\n| Outcome 1 | 17.34 | 5 | .190 |\n| Outcome 2 | 1.32 | 6 | .971 |",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T167",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & F & p & df1 & df2 \\\\\n\\midrule\nOutcome 1 & 1.31 & 0.253 & 1 & 272 \\\\\n\\midrule\nOutcome 2 & 3.39 & 0.011 & 4 & 156 \\\\\n\\midrule\nOutcome 3 & 2.29 & 0.103 & 2 & 270 \\\\\n\\midrule\nOutcome 4 & 0.53 & 0.606 & 4 & 133 \\\\\n\\midrule\nOutcome 5 & 3.08 & 0.917 & 5 & 69 \\\\\n\\midrule\nOutcome 6 & 4.54 & 0.034 & 1 & 226 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T168",
+"format": "comma",
+"kind": "F",
+"text": "Table 168. Results\nOutcome\tF\tdf2\tdf1\tp\nOutcome 1\t2,92\t320\t6\t0,553\nOutcome 2\t4,15\t22\t5\t0,008",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T169",
+"format": "tab",
+"kind": "z",
+"text": "Table 169. Results\nOutcome\tp\tz\nOutcome 1\t.009\t2.60\nOutcome 2\t.322\t-1.14",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T170",
+"format": "pipe",
+"kind": "t",
+"text": "Table 170. Results\n\n| Outcome | p | df | t |\n|---|---|---|---|\n| Outcome 1 | 0.310 | 99 | 0.14 |\n| Outcome 2 | 0.088 | 91 | -0.85 |\n| Outcome 3 | 0.057 | 43 | 0.78 |\n| Outcome 4 | 0.225 | 104 | -1.22 |",
+"errors": [
+1,
+1,
+1,
+0
+]
+},
+{
+"id": "T171",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & r \\\\\n\\midrule\nOutcome 1 & 0.112 & 47 & 0.23 \\\\\n\\midrule\nOutcome 2 & 0.123 & 24 & 0.31 \\\\\n\\midrule\nOutcome 3 & 0.469 & 210 & -0.05 \\\\\n\\midrule\nOutcome 4 & 0.437 & 91 & -0.17 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T172",
+"format": "comma",
+"kind": "r",
+"text": "Table 172. Results\nOutcome\tdf\tp\tr\nOutcome 1\t193\t,677\t0,03\nOutcome 2\t213\t,884\t0,01\nOutcome 3\t36\t,015\t-0,39",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T173",
+"format": "tab",
+"kind": "r",
+"text": "Table 173. Results\nOutcome\tr\tdf\tp\nOutcome 1\t0.11\t146\t0.183\nOutcome 2\t0.23\t163\t0.003\nOutcome 3\t0.11\t254\t0.079\nOutcome 4\t-0.12\t190\t0.097\nOutcome 5\t-0.26\t129\t0.003",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T174",
+"format": "pipe",
+"kind": "z",
+"text": "Table 174. Results\n\n| Outcome | z | p |\n|---|---|---|\n| Outcome 1 | -1.34 | 0.180 |\n| Outcome 2 | -2.92 | 0.004 |\n| Outcome 3 | 2.92 | 0.479 |\n| Outcome 4 | 1.94 | 0.052 |\n| Outcome 5 | 0.36 | 0.842 |\n| Outcome 6 | -2.48 | 0.013 |",
+"errors": [
+0,
+0,
+1,
+0,
+1,
+0
+]
+},
+{
+"id": "T175",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df1 & F & df2 & p \\\\\n\\midrule\nOutcome 1 & 3 & 3.59 & 299 & .014 \\\\\n\\midrule\nOutcome 2 & 2 & 1.88 & 206 & .155 \\\\\n\\midrule\nOutcome 3 & 1 & 7.52 & 27 & .011 \\\\\n\\midrule\nOutcome 4 & 1 & 3.80 & 299 & .293 \\\\\n\\midrule\nOutcome 5 & 1 & 7.92 & 281 & .005 \\\\\n\\midrule\nOutcome 6 & 5 & 1.15 & 69 & .343 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T176",
+"format": "comma",
+"kind": "F",
+"text": "Table 176. Results\nOutcome\tdf2\tp\tdf1\tF\nOutcome 1\t333\t0,743\t4\t0,49\nOutcome 2\t134\t0,005\t1\t8,04",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T177",
+"format": "tab",
+"kind": "r",
+"text": "Table 177. Results\nOutcome\tdf\tr\tp\nOutcome 1\t13\t-0.23\t0.410\nOutcome 2\t290\t-0.09\t0.766",
+"errors": [
+0,
+1
+]
+},
+{
+"id": "T178",
+"format": "pipe",
+"kind": "t",
+"text": "Table 178. Results\n\n| Outcome | t | df | p |\n|---|---|---|---|\n| Outcome 1 | 0.44 | 35 | .067 |\n| Outcome 2 | -2.63 | 123 | .010 |\n| Outcome 3 | -0.96 | 138 | .339 |\n| Outcome 4 | -1.94 | 192 | .054 |",
+"errors": [
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T179",
+"format": "latex",
+"kind": "t",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & t & df & p \\\\\n\\midrule\nOutcome 1 & -3.51 & 16 & 0.602 \\\\\n\\midrule\nOutcome 2 & 0.11 & 120 & 0.913 \\\\\n\\midrule\nOutcome 3 & 2.52 & 87 & 0.133 \\\\\n\\midrule\nOutcome 4 & -2.42 & 216 & 0.016 \\\\\n\\midrule\nOutcome 5 & 2.87 & 103 & 0.005 \\\\\n\\midrule\nOutcome 6 & 0.40 & 255 & 0.689 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T180",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 180. Results\nOutcome\tdf\tp\tχ²\nOutcome 1\t5\t0,980\t0,75\nOutcome 2\t4\t0,249\t5,40",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T181",
+"format": "tab",
+"kind": "z",
+"text": "Table 181. Results\nOutcome\tz\tp\nOutcome 1\t-2.30\t.021\nOutcome 2\t-0.14\t.552\nOutcome 3\t2.36\t.018\nOutcome 4\t-2.87\t.671\nOutcome 5\t-2.46\t.014",
+"errors": [
+0,
+1,
+0,
+1,
+0
+]
+},
+{
+"id": "T182",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 182. Results\n\n| Outcome | df | p | χ² |\n|---|---|---|---|\n| Outcome 1 | 3 | 0.253 | 2.91 |\n| Outcome 2 | 3 | 0.753 | 11.77 |\n| Outcome 3 | 3 | 0.003 | 13.98 |\n| Outcome 4 | 4 | 0.040 | 10.04 |",
+"errors": [
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T183",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & z & p \\\\\n\\midrule\nOutcome 1 & -2.23 & 0.026 \\\\\n\\midrule\nOutcome 2 & 1.00 & 0.724 \\\\\n\\midrule\nOutcome 3 & -1.31 & 0.190 \\\\\n\\midrule\nOutcome 4 & 1.07 & 0.285 \\\\\n\\midrule\nOutcome 5 & 1.63 & 0.103 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T184",
+"format": "comma",
+"kind": "t",
+"text": "Table 184. Results\nOutcome\tt\tdf\tp\nOutcome 1\t-1,02\t255\t,309\nOutcome 2\t-3,08\t126\t,003\nOutcome 3\t-1,85\t19\t,744\nOutcome 4\t2,09\t191\t,133\nOutcome 5\t-1,34\t62\t,185",
+"errors": [
+0,
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T185",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 185. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t5.83\t0.120\t3\nOutcome 2\t4.19\t0.041\t1",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T186",
+"format": "pipe",
+"kind": "t",
+"text": "Table 186. Results\n\n| Outcome | p | t | df |\n|---|---|---|---|\n| Outcome 1 | 0.015 | -2.60 | 26 |\n| Outcome 2 | 0.727 | 0.35 | 135 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T187",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & $\\chi^2$ \\\\\n\\midrule\nOutcome 1 & .978 & 4 & 14.66 \\\\\n\\midrule\nOutcome 2 & .058 & 3 & 7.49 \\\\\n\\midrule\nOutcome 3 & .009 & 2 & 9.47 \\\\\n\\midrule\nOutcome 4 & .135 & 5 & 13.50 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0,
+1
+]
+},
+{
+"id": "T188",
+"format": "comma",
+"kind": "z",
+"text": "Table 188. Results\nOutcome\tz\tp\nOutcome 1\t-1,94\t0,052\nOutcome 2\t3,05\t0,481\nOutcome 3\t0,91\t0,363\nOutcome 4\t2,25\t0,024\nOutcome 5\t-0,22\t0,826\nOutcome 6\t1,03\t0,303",
+"errors": [
+0,
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T189",
+"format": "tab",
+"kind": "r",
+"text": "Table 189. Results\nOutcome\tdf\tr\tp\nOutcome 1\t54\t0.33\t0.013\nOutcome 2\t231\t0.19\t0.004",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T190",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 190. Results\n\n| Outcome | df | χ² | p |\n|---|---|---|---|\n| Outcome 1 | 2 | 3.52 | .172 |\n| Outcome 2 | 3 | 2.96 | .398 |\n| Outcome 3 | 3 | 13.35 | .004 |\n| Outcome 4 | 2 | 8.75 | .013 |",
+"errors": [
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T191",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & r \\\\\n\\midrule\nOutcome 1 & 160 & 0.430 & -0.13 \\\\\n\\midrule\nOutcome 2 & 27 & 0.071 & 0.34 \\\\\n\\midrule\nOutcome 3 & 52 & 0.033 & 0.29 \\\\\n\\midrule\nOutcome 4 & 85 & 0.854 & 0.02 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0,
+0
+]
+},
+{
+"id": "T192",
+"format": "comma",
+"kind": "t",
+"text": "Table 192. Results\nOutcome\tp\tdf\tt\nOutcome 1\t0,163\t167\t-1,40\nOutcome 2\t0,402\t180\t-0,84\nOutcome 3\t0,649\t75\t2,78",
+"errors": [
+0,
+0,
+1
+]
+},
+{
+"id": "T193",
+"format": "tab",
+"kind": "F",
+"text": "Table 193. Results\nOutcome\tdf1\tF\tdf2\tp\nOutcome 1\t6\t0.21\t41\t.693\nOutcome 2\t2\t1.71\t122\t.127",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T194",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 194. Results\n\n| Outcome | χ² | df | p |\n|---|---|---|---|\n| Outcome 1 | 12.78 | 4 | 0.645 |\n| Outcome 2 | 2.08 | 1 | 0.200 |\n| Outcome 3 | 4.22 | 5 | 0.518 |\n| Outcome 4 | 1.08 | 1 | 0.901 |\n| Outcome 5 | 5.17 | 1 | 0.023 |",
+"errors": [
+1,
+1,
+0,
+1,
+0
+]
+},
+{
+"id": "T195",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df & $\\chi^2$ \\\\\n\\midrule\nOutcome 1 & 0.015 & 5 & 14.03 \\\\\n\\midrule\nOutcome 2 & 0.115 & 6 & 10.24 \\\\\n\\midrule\nOutcome 3 & 0.107 & 6 & 10.45 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T196",
+"format": "comma",
+"kind": "t",
+"text": "Table 196. Results\nOutcome\tp\tt\tdf\nOutcome 1\t,025\t-2,31\t54\nOutcome 2\t,314\t-1,04\t16\nOutcome 3\t,003\t3,03\t137\nOutcome 4\t,171\t2,19\t122\nOutcome 5\t,010\t2,59\t286\nOutcome 6\t,423\t3,03\t157",
+"errors": [
+0,
+0,
+0,
+1,
+0,
+1
+]
+},
+{
+"id": "T197",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 197. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t12.75\t0.534\t6\nOutcome 2\t14.90\t0.942\t4",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T198",
+"format": "pipe",
+"kind": "r",
+"text": "Table 198. Results\n\n| Outcome | df | p | r |\n|---|---|---|---|\n| Outcome 1 | 29 | 0.234 | -0.22 |\n| Outcome 2 | 236 | 0.090 | 0.11 |\n| Outcome 3 | 20 | 0.005 | -0.58 |",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T199",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & z & p \\\\\n\\midrule\nOutcome 1 & 2.44 & .015 \\\\\n\\midrule\nOutcome 2 & -1.81 & .070 \\\\\n\\midrule\nOutcome 3 & 1.24 & .215 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T200",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 200. Results\nOutcome\tp\tdf\tχ²\nOutcome 1\t0,202\t3\t12,26\nOutcome 2\t0,336\t5\t13,40",
+"errors": [
+1,
+1
+]
+},
+{
+"id": "T201",
+"format": "tab",
+"kind": "F",
+"text": "Table 201. Results\nOutcome\tp\tdf2\tF\tdf1\nOutcome 1\t0.075\t56\t2.71\t2\nOutcome 2\t0.067\t244\t3.38\t1\nOutcome 3\t0.319\t251\t1.18\t5\nOutcome 4\t0.907\t20\t0.30\t5\nOutcome 5\t0.016\t168\t5.97\t1",
+"errors": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T202",
+"format": "pipe",
+"kind": "t",
+"text": "Table 202. Results\n\n| Outcome | df | p | t |\n|---|---|---|---|\n| Outcome 1 | 149 | .431 | 0.79 |\n| Outcome 2 | 266 | .689 | 1.36 |\n| Outcome 3 | 108 | .006 | -2.78 |\n| Outcome 4 | 113 | .007 | -2.75 |\n| Outcome 5 | 236 | .018 | 2.39 |\n| Outcome 6 | 28 | .023 | -2.40 |",
+"errors": [
+0,
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T203",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & z \\\\\n\\midrule\nOutcome 1 & 0.922 & -2.91 \\\\\n\\midrule\nOutcome 2 & 0.126 & -1.53 \\\\\n\\midrule\nOutcome 3 & 0.591 & 0.14 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+1
+]
+},
+{
+"id": "T204",
+"format": "comma",
+"kind": "z",
+"text": "Table 204. Results\nOutcome\tp\tz\nOutcome 1\t0,418\t0,81\nOutcome 2\t0,815\t-1,89\nOutcome 3\t0,050\t1,96\nOutcome 4\t0,175\t2,33",
+"errors": [
+0,
+1,
+0,
+1
+]
+},
+{
+"id": "T205",
+"format": "tab",
+"kind": "z",
+"text": "Table 205. Results\nOutcome\tp\tz\nOutcome 1\t.004\t-2.92\nOutcome 2\t.366\t-2.42\nOutcome 3\t.174\t1.36\nOutcome 4\t.126\t2.02\nOutcome 5\t.695\t1.23",
+"errors": [
+0,
+1,
+0,
+1,
+1
+]
+},
+{
+"id": "T206",
+"format": "pipe",
+"kind": "F",
+"text": "Table 206. Results\n\n| Outcome | F | p | df1 | df2 |\n|---|---|---|---|---|\n| Outcome 1 | 1.38 | 0.221 | 6 | 383 |\n| Outcome 2 | 1.47 | 0.227 | 1 | 236 |\n| Outcome 3 | 4.75 | 0.566 | 4 | 55 |\n| Outcome 4 | 4.08 | 0.019 | 2 | 143 |\n| Outcome 5 | 3.94 | 0.005 | 4 | 103 |",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T207",
+"format": "latex",
+"kind": "z",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & z & p \\\\\n\\midrule\nOutcome 1 & 2.68 & 0.007 \\\\\n\\midrule\nOutcome 2 & -0.35 & 0.726 \\\\\n\\midrule\nOutcome 3 & 2.70 & 0.146 \\\\\n\\midrule\nOutcome 4 & 2.97 & 0.003 \\\\\n\\midrule\nOutcome 5 & -1.21 & 0.226 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T208",
+"format": "comma",
+"kind": "t",
+"text": "Table 208. Results\nOutcome\tt\tp\tdf\nOutcome 1\t-0,49\t,625\t174\nOutcome 2\t-1,19\t,235\t265",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T209",
+"format": "tab",
+"kind": "r",
+"text": "Table 209. Results\nOutcome\tp\tdf\tr\nOutcome 1\t0.119\t299\t-0.09\nOutcome 2\t0.085\t126\t0.26\nOutcome 3\t0.614\t138\t0.06\nOutcome 4\t0.003\t33\t-0.49",
+"errors": [
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T210",
+"format": "pipe",
+"kind": "t",
+"text": "Table 210. Results\n\n| Outcome | p | t | df |\n|---|---|---|---|\n| Outcome 1 | 0.002 | -3.12 | 226 |\n| Outcome 2 | 0.015 | 2.44 | 297 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T211",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & $\\chi^2$ & p \\\\\n\\midrule\nOutcome 1 & 1 & 6.95 & .244 \\\\\n\\midrule\nOutcome 2 & 1 & 8.52 & .762 \\\\\n\\midrule\nOutcome 3 & 4 & 15.86 & .003 \\\\\n\\midrule\nOutcome 4 & 3 & 7.97 & .047 \\\\\n\\midrule\nOutcome 5 & 2 & 0.97 & .616 \\\\\n\\midrule\nOutcome 6 & 3 & 8.46 & .850 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+1,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T212",
+"format": "comma",
+"kind": "z",
+"text": "Table 212. Results\nOutcome\tp\tz\nOutcome 1\t0,005\t-2,78\nOutcome 2\t0,038\t2,08\nOutcome 3\t0,029\t-2,19\nOutcome 4\t0,003\t-3,02\nOutcome 5\t0,174\t-1,36\nOutcome 6\t0,032\t-2,15",
+"errors": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T213",
+"format": "tab",
+"kind": "z",
+"text": "Table 213. Results\nOutcome\tp\tz\nOutcome 1\t0.250\t-1.15\nOutcome 2\t0.210\t-2.44\nOutcome 3\t0.312\t1.75\nOutcome 4\t0.276\t-1.09",
+"errors": [
+0,
+1,
+1,
+0
+]
+},
+{
+"id": "T214",
+"format": "pipe",
+"kind": "t",
+"text": "Table 214. Results\n\n| Outcome | df | p | t |\n|---|---|---|---|\n| Outcome 1 | 54 | .946 | -3.13 |\n| Outcome 2 | 288 | .034 | -2.13 |",
+"errors": [
+1,
+0
+]
+},
+{
+"id": "T215",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & r \\\\\n\\midrule\nOutcome 1 & 8 & 0.321 & -0.35 \\\\\n\\midrule\nOutcome 2 & 183 & 0.344 & -0.07 \\\\\n\\midrule\nOutcome 3 & 201 & 0.571 & -0.04 \\\\\n\\midrule\nOutcome 4 & 52 & 0.012 & 0.34 \\\\\n\\midrule\nOutcome 5 & 43 & 0.483 & -0.30 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T216",
+"format": "comma",
+"kind": "F",
+"text": "Table 216. Results\nOutcome\tdf1\tp\tF\tdf2\nOutcome 1\t4\t0,572\t0,73\t233\nOutcome 2\t2\t0,632\t0,46\t339\nOutcome 3\t6\t0,062\t2,02\t343",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T217",
+"format": "tab",
+"kind": "chi2",
+"text": "Table 217. Results\nOutcome\tχ²\tdf\tp\nOutcome 1\t4.61\t2\t.747\nOutcome 2\t5.29\t2\t.071\nOutcome 3\t11.97\t6\t.063\nOutcome 4\t0.69\t3\t.876\nOutcome 5\t2.71\t5\t.745\nOutcome 6\t17.03\t6\t.009",
+"errors": [
+1,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T218",
+"format": "pipe",
+"kind": "chi2",
+"text": "Table 218. Results\n\n| Outcome | χ² | df | p |\n|---|---|---|---|\n| Outcome 1 | 1.64 | 6 | 0.950 |\n| Outcome 2 | 13.73 | 3 | 0.003 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T219",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & r & df \\\\\n\\midrule\nOutcome 1 & 0.515 & 0.03 & 195 \\\\\n\\midrule\nOutcome 2 & 0.009 & 0.17 & 231 \\\\\n\\midrule\nOutcome 3 & 0.019 & -0.27 & 73 \\\\\n\\midrule\nOutcome 4 & 0.078 & -0.06 & 114 \\\\\n\\midrule\nOutcome 5 & 0.644 & 0.04 & 134 \\\\\n\\midrule\nOutcome 6 & 0.034 & -0.20 & 111 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T220",
+"format": "comma",
+"kind": "r",
+"text": "Table 220. Results\nOutcome\tr\tp\tdf\nOutcome 1\t0,02\t,823\t126\nOutcome 2\t-0,32\t,002\t86\nOutcome 3\t0,06\t,376\t218\nOutcome 4\t-0,13\t,437\t36\nOutcome 5\t0,09\t,239\t171\nOutcome 6\t0,10\t,194\t12",
+"errors": [
+0,
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T221",
+"format": "tab",
+"kind": "r",
+"text": "Table 221. Results\nOutcome\tr\tp\tdf\nOutcome 1\t0.39\t0.894\t21\nOutcome 2\t0.28\t0.013\t76\nOutcome 3\t-0.07\t0.543\t76",
+"errors": [
+1,
+0,
+0
+]
+},
+{
+"id": "T222",
+"format": "pipe",
+"kind": "z",
+"text": "Table 222. Results\n\n| Outcome | p | z |\n|---|---|---|\n| Outcome 1 | 0.596 | 0.53 |\n| Outcome 2 | 0.004 | -2.89 |\n| Outcome 3 | 0.352 | 2.42 |\n| Outcome 4 | 0.023 | -2.27 |",
+"errors": [
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T223",
+"format": "latex",
+"kind": "F",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & p & df2 & df1 & F \\\\\n\\midrule\nOutcome 1 & .007 & 40 & 3 & 4.70 \\\\\n\\midrule\nOutcome 2 & .012 & 40 & 3 & 4.17 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T224",
+"format": "comma",
+"kind": "F",
+"text": "Table 224. Results\nOutcome\tp\tdf2\tdf1\tF\nOutcome 1\t0,015\t213\t3\t3,59\nOutcome 2\t0,842\t351\t3\t2,39\nOutcome 3\t0,010\t299\t3\t3,87\nOutcome 4\t0,986\t126\t2\t4,41\nOutcome 5\t0,300\t398\t6\t1,21\nOutcome 6\t0,716\t139\t6\t0,28",
+"errors": [
+0,
+1,
+0,
+1,
+0,
+1
+]
+},
+{
+"id": "T225",
+"format": "tab",
+"kind": "z",
+"text": "Table 225. Results\nOutcome\tp\tz\nOutcome 1\t0.960\t-0.05\nOutcome 2\t0.317\t1.00\nOutcome 3\t0.003\t2.98",
+"errors": [
+0,
+0,
+0
+]
+},
+{
+"id": "T226",
+"format": "pipe",
+"kind": "z",
+"text": "Table 226. Results\n\n| Outcome | p | z |\n|---|---|---|\n| Outcome 1 | .005 | 2.78 |\n| Outcome 2 | .003 | -2.93 |",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T227",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & r \\\\\n\\midrule\nOutcome 1 & 53 & 0.330 & 0.16 \\\\\n\\midrule\nOutcome 2 & 61 & 0.436 & -0.10 \\\\\n\\midrule\nOutcome 3 & 15 & 0.719 & 0.05 \\\\\n\\midrule\nOutcome 4 & 155 & 0.670 & -0.16 \\\\\n\\midrule\nOutcome 5 & 8 & 0.826 & -0.08 \\\\\n\\midrule\nOutcome 6 & 250 & 0.017 & 0.15 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T228",
+"format": "comma",
+"kind": "t",
+"text": "Table 228. Results\nOutcome\tdf\tt\tp\nOutcome 1\t134\t-0,45\t0,653\nOutcome 2\t197\t-2,24\t0,026\nOutcome 3\t53\t1,14\t0,259\nOutcome 4\t66\t2,22\t0,030\nOutcome 5\t185\t1,38\t0,247",
+"errors": [
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T229",
+"format": "tab",
+"kind": "z",
+"text": "Table 229. Results\nOutcome\tz\tp\nOutcome 1\t2.12\t.661\nOutcome 2\t0.51\t.470\nOutcome 3\t1.44\t.150",
+"errors": [
+1,
+1,
+0
+]
+},
+{
+"id": "T230",
+"format": "pipe",
+"kind": "F",
+"text": "Table 230. Results\n\n| Outcome | df1 | p | F | df2 |\n|---|---|---|---|---|\n| Outcome 1 | 4 | 0.446 | 3.82 | 127 |\n| Outcome 2 | 1 | 0.015 | 6.05 | 179 |\n| Outcome 3 | 5 | 0.003 | 3.79 | 214 |\n| Outcome 4 | 5 | 0.003 | 3.77 | 262 |\n| Outcome 5 | 6 | 0.020 | 2.57 | 192 |",
+"errors": [
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"id": "T231",
+"format": "latex",
+"kind": "chi2",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & $\\chi^2$ & p \\\\\n\\midrule\nOutcome 1 & 5 & 6.68 & 0.981 \\\\\n\\midrule\nOutcome 2 & 5 & 4.32 & 0.504 \\\\\n\\midrule\nOutcome 3 & 4 & 7.96 & 0.093 \\\\\n\\midrule\nOutcome 4 & 5 & 16.50 & 0.006 \\\\\n\\midrule\nOutcome 5 & 1 & 3.70 & 0.054 \\\\\n\\midrule\nOutcome 6 & 6 & 1.79 & 0.325 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+1,
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"id": "T232",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 232. Results\nOutcome\tχ²\tp\tdf\nOutcome 1\t8,56\t,073\t4\nOutcome 2\t14,76\t,270\t3\nOutcome 3\t14,28\t,565\t3",
+"errors": [
+0,
+1,
+1
+]
+},
+{
+"id": "T233",
+"format": "tab",
+"kind": "z",
+"text": "Table 233. Results\nOutcome\tz\tp\nOutcome 1\t0.55\t0.582\nOutcome 2\t2.74\t0.006\nOutcome 3\t-1.13\t0.258\nOutcome 4\t2.81\t0.470\nOutcome 5\t1.22\t0.222",
+"errors": [
+0,
+0,
+0,
+1,
+0
+]
+},
+{
+"id": "T234",
+"format": "pipe",
+"kind": "t",
+"text": "Table 234. Results\n\n| Outcome | t | p | df |\n|---|---|---|---|\n| Outcome 1 | -1.16 | 0.248 | 163 |\n| Outcome 2 | -0.92 | 0.358 | 255 |\n| Outcome 3 | 3.09 | 0.682 | 92 |\n| Outcome 4 | 1.21 | 0.227 | 236 |\n| Outcome 5 | -2.11 | 0.250 | 61 |\n| Outcome 6 | 0.48 | 0.632 | 134 |",
+"errors": [
+0,
+0,
+1,
+0,
+1,
+0
+]
+},
+{
+"id": "T235",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & r & p \\\\\n\\midrule\nOutcome 1 & 48 & 0.02 & .890 \\\\\n\\midrule\nOutcome 2 & 21 & -0.05 & .821 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0
+]
+},
+{
+"id": "T236",
+"format": "comma",
+"kind": "chi2",
+"text": "Table 236. Results\nOutcome\tp\tχ²\tdf\nOutcome 1\t0,048\t3,90\t1\nOutcome 2\t0,042\t9,92\t4\nOutcome 3\t0,813\t4,81\t2\nOutcome 4\t0,427\t1,70\t2\nOutcome 5\t0,018\t10,06\t3",
+"errors": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"id": "T237",
+"format": "tab",
+"kind": "t",
+"text": "Table 237. Results\nOutcome\tdf\tt\tp\nOutcome 1\t49\t-0.25\t0.187\nOutcome 2\t233\t1.21\t0.228\nOutcome 3\t268\t2.47\t0.014\nOutcome 4\t261\t-0.74\t0.300",
+"errors": [
+1,
+0,
+0,
+1
+]
+},
+{
+"id": "T238",
+"format": "pipe",
+"kind": "r",
+"text": "Table 238. Results\n\n| Outcome | df | r | p |\n|---|---|---|---|\n| Outcome 1 | 257 | 0.14 | .249 |\n| Outcome 2 | 12 | 0.50 | .178 |\n| Outcome 3 | 186 | 0.15 | .040 |\n| Outcome 4 | 283 | 0.17 | .004 |",
+"errors": [
+1,
+1,
+0,
+0
+]
+},
+{
+"id": "T239",
+"format": "latex",
+"kind": "r",
+"text": "\\begin{table}\\caption{Results}\\begin{tabular}{lrrr}\\toprule\nOutcome & df & p & r \\\\\n\\midrule\nOutcome 1 & 21 & 0.196 & 0.28 \\\\\n\\midrule\nOutcome 2 & 298 & 0.167 & -0.08 \\\\\n\\midrule\nOutcome 3 & 97 & 0.525 & 0.13 \\\\\n\\bottomrule\\end{tabular}\\end{table}",
+"errors": [
+0,
+0,
+1
+]
+},
+{
+"id": "T240",
+"format": "comma",
+"kind": "z",
+"text": "Table 240. Results\nOutcome\tz\tp\nOutcome 1\t-1,96\t0,050\nOutcome 2\t0,64\t0,522\nOutcome 3\t-0,10\t0,920\nOutcome 4\t-0,39\t0,129\nOutcome 5\t2,94\t0,714\nOutcome 6\t-2,34\t0,737",
+"errors": [
+0,
+0,
+0,
+1,
+1,
+1
+]
+}
+]

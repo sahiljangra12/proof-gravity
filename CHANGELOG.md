@@ -1,5 +1,9 @@
 # Changelog
 
+## Engine 1.1.0 (31 December 2026)
+
+Tests printed in tables are now checked. Before this, `t(28) = 0.50, p = .003` was flagged in a sentence and passed over in silence in a table. The checker reads tab-separated, Markdown, LaTeX, Word, web page and simple PDF tables, names the row and columns it used, and lists rows it could not match. Every check now ends with what was read and what was not. The command line reads LaTeX the same way as the site.
+
 ## 30 December 2026
 
 Light and dark switch in the header. Search covers every page and forgives a typing slip. Chart labels stay clear of the heading, and the About page fits, on very small phones.

@@ -1,8 +1,10 @@
 # Known limitations
 
 - Accuracy on real published papers is unknown.
-- PDF text is read in the order in which it is stored. Tables, columns, footnotes and equations can be scrambled, and numbers in table cells are often missed. There is no text recognition for scans.
-- Word files lose their table layout and have no page numbers.
+- PDF text is read in the order in which it is stored. Columns, footnotes and equations can be scrambled. Simple tables of tests are read by the gaps between cells. Tables without plain headings, with wrapped rows or with several results in one cell are often missed. There is no text recognition for scans.
+- Word files have no page numbers. Merged cells can stop a table from being matched, and it is then listed as not checked.
+- A test in a table is checked only when the statistic, its degrees of freedom and one P-value stand in one row under headings that name them. Coefficients, intervals and percentages in tables are not checked.
+- The table reader was tested on 240 invented tables and six small files. Its accuracy on tables in real papers is unknown.
 - Stata .dta and SPSS .sav files are not supported.
 - Section, claim, design and reporting rules match English word patterns. They miss context and make mistakes in both directions.
 - Results are compared across the abstract and body by number only. Numbers are not compared between tables.

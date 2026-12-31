@@ -1,4 +1,4 @@
-export const ENGINE_VERSION = '1.0.1';
+export const ENGINE_VERSION = '1.1.0';
 export type Status = 'consistent' | 'consistent-rounding' | 'potential' | 'discrepancy' | 'extraction' | 'unsupported' | 'insufficient' | 'review';
 export const STATUS: Record<Status, { label: string; meaning: string }> = {
   consistent: { label: 'Consistent', meaning: 'The reported numbers agree with each other as printed.' },
@@ -12,7 +12,7 @@ export const STATUS: Record<Status, { label: string; meaning: string }> = {
 };
 export type Severity = 'critical' | 'major' | 'moderate' | 'minor' | 'info' | 'unresolved' | 'insufficient';
 export const SEVERITY: Record<Severity, string> = { critical: 'Critical confirmed discrepancy', major: 'Major concern', moderate: 'Moderate concern', minor: 'Minor reporting issue', info: 'Informational', unresolved: 'Unresolved', insufficient: 'Insufficient information' };
-export interface Location { file?: string; page?: number; line?: number; section?: string; quote?: string; start?: number; end?: number }
+export interface Location { file?: string; page?: number; line?: number; section?: string; /** table, row and columns */ cell?: string; quote?: string; start?: number; end?: number }
 export interface Finding {
   id: string; area: 'statistics' | 'data' | 'citations' | 'methodology' | 'claims' | 'reproducibility' | 'reporting' | 'ml';
   title: string; status: Status; severity: Severity;
