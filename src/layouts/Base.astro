@@ -2,8 +2,8 @@
 import '../styles/site.css'; import '../family/labs.css'; import mona from '../family/fonts/mona-latin.woff2?url'; import Header from '../family/Header.astro'; import Footer from '../family/Footer.astro';
 import { GROUPS, MAIN } from '../data/nav';
 import { ENGINE_VERSION } from '../engine/types';
-interface Props { title: string; description: string; index?: boolean }
-const { title, description, index = true } = Astro.props;
+interface Props { title: string; description: string; index?: boolean; photo?: boolean }
+const { title, description, index = true, photo } = Astro.props;
 const b = import.meta.env.BASE_URL.replace(/\/?$/, '/'), path = Astro.url.pathname.replace(/\/?$/, '/').slice(b.length), full = title === 'ProofGravity' ? 'ProofGravity: how strong is the evidence?' : `${title} | ProofGravity`;
 const canon = new URL(b + path, Astro.site).href, og = new URL(b + 'branding/social-preview.png', Astro.site).href;
 const group = GROUPS.find(g => g.items.some(i => path.startsWith(i.path)))?.name;
@@ -23,7 +23,7 @@ const csp = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<Header lab="proof-gravity" home={b} nav={MAIN.slice(1).map(([n, p]) => [n, b + p, cur(p, n)] as const)} groups={GROUPS.map((g) => [g.name, g.items.map((i) => [i.name, b + i.path, path === i.path] as const)] as const)} over search={b + 'library/'} searchLabel="Search ProofGravity" find="Search ProofGravity" />
+<Header lab="proof-gravity" home={b} nav={MAIN.slice(1).map(([n, p]) => [n, b + p, cur(p, n)] as const)} groups={GROUPS.map((g) => [g.name, g.items.map((i) => [i.name, b + i.path, path === i.path] as const)] as const)} over photo={photo} search={b + 'library/'} searchLabel="Search ProofGravity" find="Search ProofGravity" />
 <main id="main"><slot /></main>
 <Footer lab="proof-gravity" about="Bringing claims back to evidence." groups={[...GROUPS.slice(0, 2), GROUPS[4]!, GROUPS[5]!].map((g, i) => [g.name, [...g.items.map((t) => [t.name, b + t.path] as const), ...(i === 3 ? [['Source code', 'https://github.com/sahiljangra12/proof-gravity'] as const] : [])]] as const)} themeId="theme">ProofGravity {ENGINE_VERSION}. Checks show whether numbers agree, not whether a study is true.</Footer>
 <script>
